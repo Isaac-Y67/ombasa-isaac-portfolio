@@ -1977,16 +1977,31 @@ main {
   flex-wrap: wrap;
 }
 
-
 /* ══════════════════════════════════════════════════════════════
-   MOBILE RESPONSIVE FIXES — ENHANCED
+   MOBILE RESPONSIVE FIXES — FIXED (KEEP ALL OTHER STYLES)
 ═══════════════════════════════════════════════════════════════ */
 
-/* ── 1024px ── */
-@media (max-width: 1024px) {
+/* ── 1280px ── */
+@media (max-width: 1280px) {
   .ab-hero__inner { gap: 3.5rem; }
   .ab-values__grid { grid-template-columns: repeat(3, 1fr); }
   .ab-soft-grid { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* ── 1100px ── */
+@media (max-width: 1100px) {
+  .ab-edu-grid { gap: 3rem; }
+  .ab-soft-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* ── 1024px ── */
+@media (max-width: 1024px) {
+  .ab-hero__inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 3.5rem;
+  }
+  .ab-hero__visual { order: -1; margin: 0 auto; }
   .ab-hero-socials {
     position: static;
     transform: none;
@@ -1995,7 +2010,47 @@ main {
     margin-top: 1.5rem;
     left: auto;
   }
+  .ab-hero__actions { justify-content: center; }
+  .ab-hero__pills { justify-content: center; }
+
+  .ab-card--loc { right: -2%; }
+  .ab-card--edu { left: -2%; }
+
+  .ab-story__wrap {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .ab-story__aside {
+    position: static;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+  }
+  .ab-story__rule {
+    width: 60px;
+    height: 1.5px;
+    margin-left: 0;
+    background: linear-gradient(to right, #00d4aa, transparent);
+  }
+  .ab-story__meta {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .ab-edu-grid {
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+  }
+  .ab-values__grid { grid-template-columns: repeat(2, 1fr); }
+  .ab-interests__grid { grid-template-columns: repeat(2, 1fr); }
+  .ab-skill-grid { grid-template-columns: 1fr; }
 }
+
+/* ══════════════════════════════════════════════════════════════
+   MOBILE RESPONSIVE FIXES — ABOUT PAGE
+═══════════════════════════════════════════════════════════════ */
 
 /* ── 768px ── */
 @media (max-width: 768px) {
@@ -2012,68 +2067,112 @@ main {
 
   .ab-hero__content {
     order: 2;
+    padding: 0 0.5rem;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
   }
 
   .ab-hero__visual {
     order: 1;
     padding: 0;
     margin: 0 auto;
+    width: 100%;
   }
 
+  /* ── FIX: Title ── */
   .ab-hero__title {
-    font-size: clamp(2rem, 8vw, 3rem);
-    line-height: 1.05;
+    font-size: clamp(1.8rem, 7vw, 2.8rem);
+    line-height: 1.15;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%;
+    text-align: center;
   }
 
   .ab-hero__title br {
-    display: none;
+    display: block;
   }
 
+  .ab-hero__title em {
+    display: inline-block;
+  }
+
+  /* ── FIX: Subtitle ── */
   .ab-hero__sub {
     font-size: 0.85rem;
     padding: 0 0.5rem;
+    max-width: 100%;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    text-align: center;
+    line-height: 1.7;
   }
 
+  /* ── FIX: Buttons ── */
   .ab-hero__actions {
     flex-direction: column;
     align-items: stretch;
     gap: 0.75rem;
+    padding: 0 0.5rem;
+    width: 100%;
+    max-width: 100%;
   }
 
   .ab-hero__actions .ab-cta-primary,
   .ab-hero__actions .ab-cta-ghost {
     justify-content: center;
     width: 100%;
+    text-align: center;
+    font-size: 0.78rem;
+    padding: 0.7rem 1.5rem;
+    box-sizing: border-box;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
+  /* ── FIX: Pills ── */
   .ab-hero__pills {
     justify-content: center;
     gap: 0.4rem;
+    flex-wrap: wrap;
+    padding: 0 0.5rem;
+    width: 100%;
   }
 
   .ab-pill {
-    font-size: 0.6rem;
+    font-size: 0.58rem;
     padding: 0.25rem 0.6rem;
+    white-space: nowrap;
   }
 
+  /* ── FIX: Floating Cards ── */
   .ab-card--loc,
   .ab-card--edu {
-    display: none;
+    display: none !important;
   }
 
   .ab-card--status {
-    position: static;
+    position: static !important;
     margin-top: 1rem;
     justify-content: center;
+    display: flex !important;
+    transform: none !important;
+    animation: none !important;
   }
 
+  /* ── FIX: Social Icons ── */
   .ab-hero-socials {
-    position: static;
-    transform: none;
+    position: static !important;
+    transform: none !important;
     flex-direction: row;
     justify-content: center;
     margin-top: 1.25rem;
     gap: 0.5rem;
+    left: auto !important;
+    top: auto !important;
   }
 
   .ab-hero-social {
@@ -2082,9 +2181,11 @@ main {
     font-size: 0.8rem;
   }
 
+  /* ── FIX: Image ── */
   .ab-img-wrap {
     width: 200px;
     height: 200px;
+    margin: 0 auto;
   }
 
   .ab-img-ring--outer {
@@ -2095,11 +2196,37 @@ main {
     inset: -4px;
   }
 
+  /* ── FIX: Breadcrumb ── */
   .ab-breadcrumb {
     font-size: 0.6rem;
     justify-content: center;
   }
 
+  /* ── FIX: Eyebrow ── */
+  .ab-eyebrow {
+    font-size: 0.6rem;
+    justify-content: center;
+  }
+
+  /* ── FIX: Stats Bar ── */
+  .ab-stats-bar__inner {
+    justify-content: center;
+    gap: 0.5rem;
+  }
+
+  .ab-stat-divider {
+    display: none;
+  }
+
+  .ab-stat-item {
+    min-height: 60px;
+  }
+
+  .ab-stat-item__n {
+    font-size: clamp(1.2rem, 3vw, 1.6rem);
+  }
+
+  /* ── REST OF SECTIONS ── */
   .ab-story__wrap {
     grid-template-columns: 1fr;
     gap: 2rem;
@@ -2222,23 +2349,6 @@ main {
   .ab-final-cta__actions .ab-cta-ghost {
     justify-content: center;
   }
-
-  .ab-stats-bar__inner {
-    justify-content: center;
-    gap: 0.5rem;
-  }
-
-  .ab-stat-divider {
-    display: none;
-  }
-
-  .ab-stat-item {
-    min-height: 60px;
-  }
-
-  .ab-stat-item__n {
-    font-size: clamp(1.2rem, 3vw, 1.6rem);
-  }
 }
 
 /* ── 600px ── */
@@ -2264,6 +2374,25 @@ main {
   .ab-interests__grid {
     grid-template-columns: 1fr;
   }
+
+  .ab-hero__title {
+    font-size: clamp(1.6rem, 6vw, 2.2rem);
+  }
+
+  .ab-hero__sub {
+    font-size: 0.8rem;
+  }
+
+  .ab-hero__actions .ab-cta-primary,
+  .ab-hero__actions .ab-cta-ghost {
+    font-size: 0.72rem;
+    padding: 0.6rem 1rem;
+  }
+
+  .ab-pill {
+    font-size: 0.52rem;
+    padding: 0.2rem 0.5rem;
+  }
 }
 
 /* ── 480px ── */
@@ -2273,87 +2402,104 @@ main {
   }
 
   .ab-hero {
-    padding: 5rem 0.75rem 2.5rem;
+    padding: 4.5rem 0.5rem 2.5rem;
   }
 
   .ab-hero__title {
-    font-size: clamp(1.8rem, 7vw, 2.5rem);
+    font-size: clamp(1.4rem, 5vw, 1.8rem);
+    line-height: 1.2;
   }
 
   .ab-img-wrap {
-    width: 160px;
-    height: 160px;
+    width: 150px;
+    height: 150px;
   }
 
   .ab-hero__pills {
-    gap: 0.3rem;
+    gap: 0.25rem;
   }
 
   .ab-pill {
-    font-size: 0.55rem;
-    padding: 0.2rem 0.5rem;
+    font-size: 0.48rem;
+    padding: 0.15rem 0.4rem;
   }
 
   .ab-hero-social {
-    width: 32px;
-    height: 32px;
-    font-size: 0.7rem;
+    width: 30px;
+    height: 30px;
+    font-size: 0.65rem;
   }
 
   .ab-hero__sub {
-    font-size: 0.8rem;
+    font-size: 0.7rem;
+    padding: 0 0.25rem;
   }
 
   .ab-section-title {
-    font-size: clamp(1.5rem, 7vw, 2rem);
+    font-size: clamp(1.3rem, 6vw, 1.8rem);
   }
 
   .ab-cert__title {
-    font-size: .8rem;
+    font-size: .75rem;
   }
 
   .ab-testi-card {
-    padding: 1.75rem 1rem;
+    padding: 1.5rem 0.75rem;
   }
 
   .ab-stats-bar {
-    padding: 1.75rem .75rem;
+    padding: 1.25rem 0.5rem;
   }
 
   .ab-soft-grid {
     grid-template-columns: 1fr 1fr;
+  }
+
+  .ab-hero__actions .ab-cta-primary,
+  .ab-hero__actions .ab-cta-ghost {
+    font-size: 0.65rem;
+    padding: 0.5rem 0.75rem;
+  }
+
+  .ab-hero-socials {
+    gap: 0.35rem;
+  }
+
+  .ab-card--status {
+    font-size: 0.6rem;
+    padding: 0.4rem 0.7rem;
   }
 }
 
 /* ── 380px ── */
 @media (max-width: 380px) {
   .ab-hero {
-    padding: 4.5rem 0.5rem 2rem;
+    padding: 4rem 0.25rem 2rem;
   }
 
   .ab-img-wrap {
-    width: 140px;
-    height: 140px;
+    width: 120px;
+    height: 120px;
   }
 
   .ab-hero__title {
-    font-size: clamp(1.5rem, 6vw, 2rem);
+    font-size: clamp(1.2rem, 4.5vw, 1.5rem);
   }
 
   .ab-inner {
-    padding: 0 .75rem;
+    padding: 0 .5rem;
   }
 
   .ab-stats-bar {
-    padding: 1.25rem .5rem;
+    padding: 0.75rem 0.25rem;
   }
 
   .ab-stat-item__n {
-    font-size: 1rem;
+    font-size: 0.85rem;
   }
 
   .ab-stat-item__l {
-    font-size: 0.5rem;
+    font-size: 0.4rem;
   }
 
   .ab-soft-grid {
@@ -2361,26 +2507,41 @@ main {
   }
 
   .ab-skill-row {
-    padding: 0.6rem 0.8rem;
+    padding: 0.4rem 0.5rem;
   }
 
   .ab-skill-row__name {
-    font-size: 0.7rem;
+    font-size: 0.6rem;
   }
 
   .ab-skill-row__pct {
-    font-size: 0.55rem;
+    font-size: 0.45rem;
   }
 
   .ab-pill {
-    font-size: 0.5rem;
-    padding: 0.15rem 0.4rem;
+    font-size: 0.4rem;
+    padding: 0.1rem 0.3rem;
   }
 
   .ab-hero-social {
-    width: 28px;
-    height: 28px;
-    font-size: 0.6rem;
+    width: 24px;
+    height: 24px;
+    font-size: 0.5rem;
+  }
+
+  .ab-hero__sub {
+    font-size: 0.65rem;
+  }
+
+  .ab-hero__actions .ab-cta-primary,
+  .ab-hero__actions .ab-cta-ghost {
+    font-size: 0.55rem;
+    padding: 0.4rem 0.6rem;
+  }
+
+  .ab-card--status {
+    font-size: 0.5rem;
+    padding: 0.3rem 0.6rem;
   }
 }
 
@@ -2397,7 +2558,6 @@ main {
   .ab-hero__orb,
   .ab-img-ring,
   .ab-card,
-  .ab-hero__scroll-cue i,
   .status-ping {
     animation: none !important;
   }
