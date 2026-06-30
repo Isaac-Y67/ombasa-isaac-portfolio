@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- ═══════════════════════════════════════
+       PRIMARY SEO TAGS
+  ═══════════════════════════════════════ -->
+  <title>Ombasa Isaac — Full-Stack Software Developer | Portfolio</title>
+  <meta name="description" content="Ombasa Isaac is a Full-Stack Software Developer based in Nairobi, Kenya. Specializing in Web Development, AI, and Cybersecurity. Available for freelance work." />
+  <meta name="keywords" content="Ombasa Isaac, Full-Stack Developer, Software Developer, Web Developer, AI Engineer, Cybersecurity, Nairobi, Kenya, Portfolio" />
+  <meta name="author" content="Ombasa Isaac" />
+  <link rel="canonical" href="https://ombasaisaac.dev/" />
+  <meta name="robots" content="index, follow" />
+  
+  <!-- ═══════════════════════════════════════
+       OPEN GRAPH / SOCIAL MEDIA
+  ═══════════════════════════════════════ -->
+  <meta property="og:title" content="Ombasa Isaac — Full-Stack Software Developer" />
+  <meta property="og:description" content="Full-Stack Developer based in Nairobi, Kenya. Crafting seamless digital experiences for the global web." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ombasaisaac.dev/" />
+  <meta property="og:image" content="https://ombasaisaac.dev/assets/3.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  
+  <!-- ═══════════════════════════════════════
+       TWITTER CARDS
+  ═══════════════════════════════════════ -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ombasa Isaac — Full-Stack Software Developer" />
+  <meta name="twitter:description" content="Full-Stack Developer based in Nairobi, Kenya. Crafting seamless digital experiences for the global web." />
+  <meta name="twitter:image" content="https://ombasaisaac.dev/assets/3.jpg" />
+  <meta name="twitter:site" content="@stackisaac_code" />
+  
+  <!-- ═══════════════════════════════════════
+       THEME COLOR
+  ═══════════════════════════════════════ -->
+  <meta name="theme-color" content="#00d4aa" />
+  
+  <!-- ═══════════════════════════════════════
+       FONTS & ICONS
+  ═══════════════════════════════════════ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Fraunces:ital,opsz,wght@1,9..144,300;1,9..144,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- ═══════════════════════════════════════
+       STYLES
+  ═══════════════════════════════════════ -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/index.css" />
+
+  <!-- ═══════════════════════════════════════
+       JSON-LD STRUCTURED DATA
+  ═══════════════════════════════════════ -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Ombasa Isaac",
+      "jobTitle": "Full-Stack Software Developer",
+      "url": "https://ombasaisaac.dev",
+      "sameAs": [
+        "https://github.com/Isaac-Y67",
+        "https://www.linkedin.com/in/isaac-ombasa-41383b2b2/",
+        "https://x.com/stackisaac_code",
+        "https://www.instagram.com/icytechcodes/",
+        "https://dev.to/ombasaisaac",
+        "https://stackoverflow.com/users/32886284/isaac-ombasa"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Nairobi",
+        "addressCountry": "Kenya"
+      },
+      "email": "icywriters@gmail.com",
+      "telephone": "+254791995107",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Freelance"
+      },
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "Mount Kenya University"
+      },
+      "knowsAbout": [
+        "Full-Stack Development",
+        "React",
+        "Node.js",
+        "Python",
+        "AI",
+        "Cybersecurity",
+        "Cloud Computing"
+      ]
+    }
+  </script>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "url": "https://ombasaisaac.dev",
+      "name": "Ombasa Isaac — Portfolio",
+      "description": "Full-Stack Software Developer portfolio showcasing projects, skills, and experience.",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://ombasaisaac.dev/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+  </script>
+
+</head>
+<body>
+
+  <!-- Skip link -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Scroll progress bar -->
+  <div id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════
+       HEADER — loaded dynamically
+  ═══════════════════════════════════════ -->
+  <div id="header-container"></div>
+
+  <!-- ═══════════════════════════════════════
+       MAIN CONTENT
+  ═══════════════════════════════════════ -->
+  <main id="main-content" tabindex="-1">
+    
+    <!-- =================================
+          HERO SECTION
+    ================================= -->
+    <section class="hero" id="hero" aria-label="Hero introduction">
+      <div class="hero__grid-bg" aria-hidden="true"></div>
+      <div class="hero__orb hero__orb--teal" aria-hidden="true"></div>
+      <div class="hero__orb hero__orb--gold" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow">
+            <span class="status-dot" aria-hidden="true"><span class="status-ping"></span></span>
+            Open to work &nbsp;·&nbsp; Nairobi, Kenya
+          </p>
+          <h1 class="hero__title">
+            Hello, I'm <br>
+            <em class="hero__em">Ombasa</em> <br>
+            Isaac
+          </h1>
+          <p class="hero__sub">
+            Full-Stack Software Developer &amp; Computer Scientist.
+            Passionate about Web Development, AI, and Cybersecurity.
+            I build clean, performant digital experiences for the global web.
+          </p>
+          <div class="hero__ctas">
+            <a href="projects.html" class="cta-primary">
+              View My Work
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a href="contact.html" class="cta-ghost">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              Hire Me
+            </a>
+          </div>
+          <div class="hero__stats" role="list" aria-label="Key statistics">
+            <div class="hero__stat" role="listitem">
+              <span class="hero__stat-n" data-count="3">0</span><span class="hero__stat-n">+</span>
+              <span class="hero__stat-l">Years Exp.</span>
+            </div>
+            <div class="hero__stat-sep" aria-hidden="true"></div>
+            <div class="hero__stat" role="listitem">
+              <span class="hero__stat-n" data-count="20">0</span><span class="hero__stat-n">+</span>
+              <span class="hero__stat-l">Projects</span>
+            </div>
+            <div class="hero__stat-sep" aria-hidden="true"></div>
+            <div class="hero__stat" role="listitem">
+              <span class="hero__stat-n" data-count="10">0</span><span class="hero__stat-n">+</span>
+              <span class="hero__stat-l">Clients</span>
+            </div>
+            <div class="hero__stat-sep" aria-hidden="true"></div>
+            <div class="hero__stat" role="listitem">
+              <span class="hero__stat-n">5</span><span class="hero__stat-n">★</span>
+              <span class="hero__stat-l">Rating</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__img-frame">
+            <div class="hero__img-ring"></div>
+            <img 
+              src="./assets/3.jpg" 
+              alt="Ombasa Isaac - Full Stack Software Developer"
+              class="hero__img"
+              width="420" height="420"
+              loading="eager"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"
+            />
+            <div class="hero__img-fallback">OI</div>
+          </div>
+          <div class="hero__float hero__float--card1">
+            <i class="fa-solid fa-code"></i>
+            <div><strong>Clean Code</strong><span>Always</span></div>
+          </div>
+          <div class="hero__float hero__float--card2">
+            <i class="fa-solid fa-rocket"></i>
+            <div><strong>3+ Years</strong><span>Experience</span></div>
+          </div>
+          <div class="hero__float hero__float--pill">
+            <span class="status-dot"><span class="status-ping"></span></span>
+            Open to Work
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="hero__scroll-cue" aria-label="Scroll to About section">
+        <span>Scroll</span>
+        <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
+      </a>
+
+      <div class="hero__tags" aria-label="Technologies I work with">
+        <span class="hero__tag">React</span>
+        <span class="hero__tag">Node.js</span>
+        <span class="hero__tag">TypeScript</span>
+        <span class="hero__tag">Python</span>
+        <span class="hero__tag">PostgreSQL</span>
+        <span class="hero__tag">Docker</span>
+        <span class="hero__tag">AWS</span>
+        <span class="hero__tag">Next.js</span>
+        <span class="hero__tag">MongoDB</span>
+        <span class="hero__tag">GraphQL</span>
+      </div>
+    </section>
+
+    <!-- =================================
+          ABOUT SNAPSHOT
+    ================================= -->
+    <section class="about-snap" id="about" aria-labelledby="about-heading">
+      <div class="section-inner">
+        <div class="about-snap__left reveal">
+          <p class="section-eyebrow">Who I Am</p>
+          <h2 class="section-title" id="about-heading">
+            A developer who <em>cares</em><br>about the details.
+          </h2>
+          <p class="about-snap__body">
+            I'm a Computer Science student and Full-Stack Developer based in Nairobi, Kenya.
+            I build end-to-end web applications - from pixel-perfect interfaces to scalable
+            server side architectures.
+          </p>
+          <p class="about-snap__body">
+            My passion lives at the intersection of <strong>clean code</strong>,
+            <strong>intuitive designs</strong>, and <strong>real-world impact</strong>.
+            Currently exploring AI integration, cloud infrastructure, and open source contribution.
+          </p>
+          <div class="about-snap__pills">
+            <span class="pill"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> BSc Computer Science</span>
+            <span class="pill"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Available Remotely</span>
+          </div>
+          <div class="about-snap__actions">
+            <a href="about.html" class="cta-primary">Full Story <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a href="#" class="cta-ghost" download><i class="fa-solid fa-download" aria-hidden="true"></i> Download CV</a>
+          </div>
+        </div>
+
+        <div class="about-snap__right reveal">
+          <div class="value-grid">
+            <div class="value-card">
+              <div class="value-card__icon"><i class="fa-solid fa-bolt" aria-hidden="true"></i></div>
+              <h3 class="value-card__title">Fast</h3>
+              <p class="value-card__body">Optimised for Core Web Vitals - speed is a feature not a bonus.</p>
+            </div>
+            <div class="value-card">
+              <div class="value-card__icon"><i class="fa-solid fa-universal-access" aria-hidden="true"></i></div>
+              <h3 class="value-card__title">Accessible</h3>
+              <p class="value-card__body">WCAG AA compliant. Built for every user on every device.</p>
+            </div>
+            <div class="value-card">
+              <div class="value-card__icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div>
+              <h3 class="value-card__title">Secure</h3>
+              <p class="value-card__body">Security-first mindset from data validation to cloud deployment.</p>
+            </div>
+            <div class="value-card">
+              <div class="value-card__icon"><i class="fa-solid fa-pen-nib" aria-hidden="true"></i></div>
+              <h3 class="value-card__title">Precise</h3>
+              <p class="value-card__body">Pixel-perfect execution - the details are never an afterthought.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================
+          SERVICES
+    ================================= -->
+    <section class="services" id="services" aria-labelledby="services-heading">
+      <div class="section-inner section-inner--center">
+        <div class="section-top reveal">
+          <p class="section-eyebrow">What I Do</p>
+          <h2 class="section-title" id="services-heading">Services I <em>specialise</em> in</h2>
+          <p class="section-sub">From concept to deployment - I handle full product lifecycle with care and precision.</p>
+        </div>
+        <div class="services__grid">
+          <div class="service-card reveal">
+            <div class="service-card__num">01</div>
+            <div class="service-card__icon"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></div>
+            <h3 class="service-card__title">Full-Stack Development</h3>
+            <p class="service-card__body">End-to-end web application using React, Node.js, Express, and PostgreSQL.</p>
+            <ul class="service-card__list" aria-label="Technologies used">
+              <li>React / Next.js</li>
+              <li>Node.js / Express</li>
+              <li>PostgreSQL / MongoDB</li>
+            </ul>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-card__num">02</div>
+            <div class="service-card__icon"><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i></div>
+            <h3 class="service-card__title">Responsive UI / UX</h3>
+            <p class="service-card__body">Pixel-perfect, accessible interfaces that feel great on every screen.</p>
+            <ul class="service-card__list">
+              <li>HTML5 / CSS3 / Sass</li>
+              <li>Tailwind CSS</li>
+              <li>Figma prototyping</li>
+            </ul>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-card__num">03</div>
+            <div class="service-card__icon"><i class="fa-solid fa-brain" aria-hidden="true"></i></div>
+            <h3 class="service-card__title">AI &amp; Automation</h3>
+            <p class="service-card__body">Intelligent features powered by Python and ML - chatbots, NLP pipelines, and more.</p>
+            <ul class="service-card__list">
+              <li>Python / TensorFlow</li>
+              <li>OpenAI API</li>
+              <li>Data pipelines</li>
+            </ul>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-card__num">04</div>
+            <div class="service-card__icon"><i class="fa-solid fa-shield" aria-hidden="true"></i></div>
+            <h3 class="service-card__title">Security &amp; DevOps</h3>
+            <p class="service-card__body">Secure deployments with Docker, CI/CD pipelines, and cloud hosting.</p>
+            <ul class="service-card__list">
+              <li>Docker / Linux</li>
+              <li>AWS / Vercel</li>
+              <li>GitHub Actions</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================
+          FEATURED PROJECTS
+    ================================= -->
+    <section class="projects" id="projects" aria-labelledby="projects-heading">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-eyebrow">My Work</p>
+            <h2 class="section-title" id="projects-heading">Featured <em>Projects</em></h2>
+            <p class="section-sub">A selection of things I've built - from AI tools to full-stack products.</p>
+          </div>
+          <a href="projects.html" class="cta-ghost">View All <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+
+        <div class="projects__filters reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn filter-btn--active" role="tab" aria-selected="true" data-filter="all">All</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="web">Web</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="ai">AI / ML</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="security">Security</button>
+        </div>
+
+        <div class="projects__grid" id="projectsGrid">
+          <!-- Project 1: AI Chatbot -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-card__img" style="background:linear-gradient(135deg,#091610 0%,#001208 100%)">
+              <div class="project-card__icon-wrap"><i class="fa-solid fa-robot" aria-hidden="true"></i></div>
+              <div class="project-card__overlay">
+                <a href="#" class="project-card__demo" target="_blank" rel="noopener noreferrer" aria-label="Live Demo - AI Chatbot"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>Live Demo</a>
+                <a href="https://github.com/Isaac-Y67" class="project-card__repo" target="_blank" rel="noopener noreferrer" aria-label="Source code - AI Chatbot"><i class="fa-brands fa-github" aria-hidden="true"></i>Code</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="project-card__tag">Python</span>
+                <span class="project-card__tag">NLP</span>
+                <span class="project-card__tag">OpenAI</span>
+              </div>
+              <h3 class="project-card__title">AI Chatbot</h3>
+              <p class="project-card__desc">Conversational AI with context aware responses, intent detection, and REST API integration.</p>
+              <div class="project-card__footer">
+                <span class="project-card__year">2024</span>
+                <a href="projects.html" class="project-card__link">Detail <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Portfolio Website -->
+          <article class="project-card reveal" data-category="web">
+            <div class="project-card__img" style="background:linear-gradient(135deg,#091220 0%,#001020 100%)">
+              <div class="project-card__icon-wrap"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
+              <div class="project-card__overlay">
+                <a href="#" class="project-card__demo" target="_blank" rel="noopener noreferrer" aria-label="Live Demo - Portfolio Website"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>Live Demo</a>
+                <a href="https://github.com/Isaac-Y67" class="project-card__repo" target="_blank" rel="noopener noreferrer" aria-label="Source code - Portfolio Website"><i class="fa-brands fa-github" aria-hidden="true"></i>Code</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="project-card__tag">HTML</span>
+                <span class="project-card__tag">CSS</span>
+                <span class="project-card__tag">JavaScript</span>
+              </div>
+              <h3 class="project-card__title">Portfolio Website</h3>
+              <p class="project-card__desc">Fully responsive portfolio with dark/light theme, typewriter effects, and scroll animations.</p>
+              <div class="project-card__footer">
+                <span class="project-card__year">2024</span>
+                <a href="projects.html" class="project-card__link">Detail <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Weather App -->
+          <article class="project-card reveal" data-category="web">
+            <div class="project-card__img" style="background:linear-gradient(135deg,#091428 0%,#001030 100%)">
+              <div class="project-card__icon-wrap"><i class="fa-solid fa-cloud-sun" aria-hidden="true"></i></div>
+              <div class="project-card__overlay">
+                <a href="#" class="project-card__demo" target="_blank" rel="noopener noreferrer" aria-label="Live Demo - Weather App"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>Live Demo</a>
+                <a href="https://github.com/Isaac-Y67" class="project-card__repo" target="_blank" rel="noopener noreferrer" aria-label="Source code - Weather App"><i class="fa-brands fa-github" aria-hidden="true"></i>Code</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="project-card__tag">JavaScript</span>
+                <span class="project-card__tag">REST API</span>
+                <span class="project-card__tag">CSS</span>
+              </div>
+              <h3 class="project-card__title">Weather App</h3>
+              <p class="project-card__desc">Real time weather dashboard with geolocation, 5-day forecasts, and animated icons.</p>
+              <div class="project-card__footer">
+                <span class="project-card__year">2023</span>
+                <a href="projects.html" class="project-card__link">Detail <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Password Manager -->
+          <article class="project-card reveal" data-category="security">
+            <div class="project-card__img" style="background:linear-gradient(135deg,#1a1000 0%,#120800 100%)">
+              <div class="project-card__icon-wrap"><i class="fa-solid fa-lock" aria-hidden="true"></i></div>
+              <div class="project-card__overlay">
+                <a href="#" class="project-card__demo" target="_blank" rel="noopener noreferrer" aria-label="Live Demo - Password Manager"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>Live Demo</a>
+                <a href="https://github.com/Isaac-Y67" class="project-card__repo" target="_blank" rel="noopener noreferrer" aria-label="Source code - Password Manager"><i class="fa-brands fa-github" aria-hidden="true"></i>Code</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="project-card__tag">Python</span>
+                <span class="project-card__tag">AES-256</span>
+                <span class="project-card__tag">Flask</span>
+              </div>
+              <h3 class="project-card__title">Password Manager</h3>
+              <p class="project-card__desc">Secure CLI password manager with AES-256 encryption and web interface built with Flask.</p>
+              <div class="project-card__footer">
+                <span class="project-card__year">2023</span>
+                <a href="projects.html" class="project-card__link">Detail <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: ML Price Predictor -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-card__img" style="background:linear-gradient(135deg,#091a10 0%,#001408 100%)">
+              <div class="project-card__icon-wrap"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
+              <div class="project-card__overlay">
+                <a href="#" class="project-card__demo" target="_blank" rel="noopener noreferrer" aria-label="Live Demo - ML Price Predictor"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>Live Demo</a>
+                <a href="https://github.com/Isaac-Y67" class="project-card__repo" target="_blank" rel="noopener noreferrer" aria-label="Source code - ML Price Predictor"><i class="fa-brands fa-github" aria-hidden="true"></i>Code</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="project-card__tag">Python</span>
+                <span class="project-card__tag">scikit-learn</span>
+                <span class="project-card__tag">Plotly</span>
+              </div>
+              <h3 class="project-card__title">ML Price Predictor</h3>
+              <p class="project-card__desc">Machine learning model predicting housing prices with regression and interactive visualisation.</p>
+              <div class="project-card__footer">
+                <span class="project-card__year">2024</span>
+                <a href="projects.html" class="project-card__link">Detail <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: Task Management App -->
+          <article class="project-card reveal" data-category="web">
+            <div class="project-card__img" style="background:linear-gradient(135deg,#091228 0%,#001020 100%)">
+              <div class="project-card__icon-wrap"><i class="fa-solid fa-list-check" aria-hidden="true"></i></div>
+              <div class="project-card__overlay">
+                <a href="#" class="project-card__demo" target="_blank" rel="noopener noreferrer" aria-label="Live Demo - Task Management App"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>Live Demo</a>
+                <a href="https://github.com/Isaac-Y67" class="project-card__repo" target="_blank" rel="noopener noreferrer" aria-label="Source code - Task Management App"><i class="fa-brands fa-github" aria-hidden="true"></i>Code</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="project-card__tag">React</span>
+                <span class="project-card__tag">Node.js</span>
+                <span class="project-card__tag">MongoDB</span>
+              </div>
+              <h3 class="project-card__title">Task Management App</h3>
+              <p class="project-card__desc">Full-stack Kanban board with drag-and-drop, user auth, and real-time updates.</p>
+              <div class="project-card__footer">
+                <span class="project-card__year">2024</span>
+                <a href="projects.html" class="project-card__link">Detail <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================
+          TECH STACK
+    ================================= -->
+    <section class="stack" id="stack" aria-label="Tech stack heading">
+      <div class="section-inner section-inner--center">
+        <div class="section-top reveal">
+          <p class="section-eyebrow">My Toolkit</p>
+          <h2 class="section-title" id="stack-heading">Technologies I <em>work with</em></h2>
+        </div>
+        <div class="stack__categories reveal">
+          <div class="stack__cat">
+            <h3 class="stack__cat-label">Frontend</h3>
+            <div class="stack__items">
+              <div class="stack__item"><i class="fa-brands fa-html5" aria-hidden="true" style="color:#e44d26;"></i><span>HTML5</span></div>
+              <div class="stack__item"><i class="fa-brands fa-css3-alt" aria-hidden="true" style="color:#2965f1;"></i><span>CSS3</span></div>
+              <div class="stack__item"><i class="fa-brands fa-js" aria-hidden="true" style="color:#f7df1e;"></i><span>JavaScript</span></div>
+              <div class="stack__item"><i class="fa-brands fa-react" aria-hidden="true" style="color:#61dafb;"></i><span>React</span></div>
+              <div class="stack__item"><i class="fa-solid fa-wind" aria-hidden="true" style="color:#38bdf8;"></i><span>Tailwind</span></div>
+            </div>
+          </div>
+          <div class="stack__cat">
+            <h3 class="stack__cat-label">Backend</h3>
+            <div class="stack__items">
+              <div class="stack__item"><i class="fa-brands fa-node-js" aria-hidden="true" style="color:#8cc84b;"></i><span>Node.js</span></div>
+              <div class="stack__item"><i class="fa-brands fa-python" aria-hidden="true" style="color:#3776ab;"></i><span>Python</span></div>
+              <div class="stack__item"><i class="fa-solid fa-database" aria-hidden="true" style="color:#4db33d;"></i><span>MongoDB</span></div>
+              <div class="stack__item"><i class="fa-solid fa-server" aria-hidden="true" style="color:#c9a84c;"></i><span>REST APIs</span></div>
+            </div>
+          </div>
+          <div class="stack__cat">
+            <h3 class="stack__cat-label">Tools &amp; Cloud</h3>
+            <div class="stack__items">
+              <div class="stack__item"><i class="fa-brands fa-git-alt" aria-hidden="true" style="color:#f05032;"></i><span>Git</span></div>
+              <div class="stack__item"><i class="fa-brands fa-github" aria-hidden="true" style="color:#eef0f4;"></i><span>GitHub</span></div>
+              <div class="stack__item"><i class="fa-brands fa-docker" aria-hidden="true" style="color:#0db7ed;"></i><span>Docker</span></div>
+              <div class="stack__item"><i class="fa-brands fa-aws" aria-hidden="true" style="color:#ff9900;"></i><span>AWS</span></div>
+              <div class="stack__item"><i class="fa-solid fa-infinity" aria-hidden="true" style="color:#00d4aa;"></i><span>CI/CD</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-bars reveal">
+          <h3 class="skill-bars__title">Core Proficiency</h3>
+          <div class="skill-bars__list">
+            <div class="skill-bar">
+              <div class="skill-bar__header"><span class="skill-bar__name">JavaScript / TypeScript</span><span class="skill-bar__pct">90%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-width="90" style="width:0%;"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__header"><span class="skill-bar__name">React / Next.js</span><span class="skill-bar__pct">85%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-width="85" style="width:0%;"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__header"><span class="skill-bar__name">Python / AI &amp; ML</span><span class="skill-bar__pct">80%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-width="80" style="width:0%;"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__header"><span class="skill-bar__name">Node.js / Express</span><span class="skill-bar__pct">82%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-width="82" style="width:0%;"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__header"><span class="skill-bar__name">Databases (SQL / NoSQL)</span><span class="skill-bar__pct">78%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-width="78" style="width:0%;"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================
+          BLOG
+    ================================= -->
+    <section class="blog" id="blog" aria-labelledby="blog-heading">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-eyebrow">Writing</p>
+            <h2 class="section-title" id="blog-heading">Latest <em>Articles</em></h2>
+            <p class="section-sub">Thoughts on code, technology, and building things that matter.</p>
+          </div>
+          <a href="blog.html" class="cta-ghost">All Posts <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <div class="blog__grid">
+          <article class="blog-card blog-card--featured reveal" aria-label="Featured article: Why Learn Python First">
+            <div class="blog-card__img blog-card__img--featured" aria-hidden="true"><i class="fa-brands fa-python"></i></div>
+            <div class="blog-card__body">
+              <div class="blog-card__meta">
+                <span class="blog-card__cat">Python</span>
+                <time class="blog-card__date" datetime="2024-11-15">Nov 15, 2024</time>
+                <span class="blog-card__read">5 min read</span>
+              </div>
+              <h3 class="blog-card__title"><a href="blog.html">Why Learn Python First? A Beginner's Perspective</a></h3>
+              <p class="blog-card__excerpt">Python's clean syntax, massive ecosystem, and versatility across web, AI, and automation make it the smartest entry point.</p>
+              <a href="blog.html" class="blog-card__cta">Read Article <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+          <div class="blog__side">
+            <article class="blog-card reveal" aria-label="Article: Mastering Git Basics">
+              <div class="blog-card__img" aria-hidden="true"><i class="fa-brands fa-git-alt"></i></div>
+              <div class="blog-card__body">
+                <div class="blog-card__meta">
+                  <span class="blog-card__cat">DevTools</span>
+                  <time class="blog-card__date" datetime="2024-10-28">Oct 28, 2024</time>
+                  <span class="blog-card__read">4 min read</span>
+                </div>
+                <h3 class="blog-card__title"><a href="blog.html">Mastering Git Basics to Boost Your Workflow</a></h3>
+                <p class="blog-card__excerpt">Essential Git commands every developer must know - branching, rebasing, and clean commit history.</p>
+                <a href="blog.html" class="blog-card__cta">Read Article <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </article>
+            <article class="blog-card reveal" aria-label="Article: Intro to Machine Learning">
+              <div class="blog-card__img" aria-hidden="true"><i class="fa-solid fa-brain"></i></div>
+              <div class="blog-card__body">
+                <div class="blog-card__meta">
+                  <span class="blog-card__cat">AI / ML</span>
+                  <time class="blog-card__date" datetime="2024-09-10">Sep 10, 2024</time>
+                  <span class="blog-card__read">7 min read</span>
+                </div>
+                <h3 class="blog-card__title"><a href="blog.html">Intro to Machine Learning - A Beginner-Friendly Guide</a></h3>
+                <p class="blog-card__excerpt">Demystifying ML from supervised learning to neural networks with practical Python examples.</p>
+                <a href="blog.html" class="blog-card__cta">Read Article <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================
+          TESTIMONIALS
+    ================================= -->
+    <section class="testimonials" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="section-inner section-inner--center">
+        <div class="section-top reveal">
+          <p class="section-eyebrow">Kind Words</p>
+          <h2 class="section-title" id="testimonials-heading">What <em>clients</em> say</h2>
+        </div>
+        <div class="testi__track-wrap reveal" role="region" aria-label="Clients testimonials carousel">
+          <div class="testi__track" id="testiTrack">
+            <blockquote class="testi-card">
+              <div class="testi-card__stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></div>
+              <p class="testi-card__text">"Ombasa delivered our e-commerce platform on time and well under budget. The attention to detail in the UI and performance optimisation was outstanding."</p>
+              <footer class="testi-card__author"><div class="testi-card__avatar" aria-hidden="true">SM</div><div><strong class="testi-card__name">Sarah M.</strong><span class="testi-card__role">CEO, NairobiShop</span></div></footer>
+            </blockquote>
+            <blockquote class="testi-card">
+              <div class="testi-card__stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></div>
+              <p class="testi-card__text">"The AI integration Isaac built for our support system reduced ticket volume by 40%. His Python skills and problem-solving approach are top-tier."</p>
+              <footer class="testi-card__author"><div class="testi-card__avatar" aria-hidden="true">JK</div><div><strong class="testi-card__name">James K.</strong><span class="testi-card__role">CTO, TechStartup KE</span></div></footer>
+            </blockquote>
+            <blockquote class="testi-card">
+              <div class="testi-card__stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></div>
+              <p class="testi-card__text">"Working with Ombasa was seamless. He understood exactly what we needed, communicated clearly, and the final product exceeded expectations."</p>
+              <footer class="testi-card__author"><div class="testi-card__avatar" aria-hidden="true">AO</div><div><strong class="testi-card__name">Amina O.</strong><span class="testi-card__role">Founder, DesignStudio</span></div></footer>
+            </blockquote>
+          </div>
+          <div class="testi__controls" aria-label="Testimonial navigation">
+            <button class="testi__btn" id="testiPrev" aria-label="Previous testimonial" type="button"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
+            <div class="testi__dots" id="testiDots" role="tablist" aria-label="Testimonials slide indicators"></div>
+            <button class="testi__btn" id="testiNext" aria-label="Next Testimonial" type="button"><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================
+          HIRE ME
+    ================================= -->
+    <section class="hire" id="hire" aria-labelledby="hire-heading">
+      <div class="hire__inner reveal">
+        <div class="hire__orb hire__orb--1" aria-hidden="true"></div>
+        <div class="hire__orb hire__orb--2" aria-hidden="true"></div>
+        <div class="hire__content">
+          <p class="section-eyebrow">Let's Work Together</p>
+          <h2 class="hire__title" id="hire-heading">Have a project in mind? <br>Let's <em>make it happen.</em></h2>
+          <p class="hire__sub">I'm available for freelance work and open to exciting full-time opportunities. Whether it's a startup MVP, a complex web app, or an AI integration - I'd love to hear about it.</p>
+          <div class="hire__actions">
+            <a href="contact.html" class="cta-primary"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i>Start a Conversation</a>
+            <a href="mailto:icywriters@gmail.com" class="cta-ghost">icywriters@gmail.com</a>
+          </div>
+          <div class="hire__socials">
+            <span class="hire__socials-label">Find me on</span>
+            <a href="https://github.com/Isaac-Y67" class="hire__social" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/isaac-ombasa-41383b2b2/" class="hire__social" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://x.com/stackisaac_code" class="hire__social" target="_blank" rel="noopener noreferrer" aria-label="Twitter / X profile"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://dev.to/ombasaisaac" class="hire__social" target="_blank" rel="noopener noreferrer" aria-label="Dev.to profile"><i class="fa-brands fa-dev"></i></a>
+            <a href="https://www.instagram.com/icytechcodes/?hl=en" class="hire__social" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://stackoverflow.com/users/32886284/isaac-ombasa" class="hire__social" target="_blank" rel="noopener noreferrer" aria-label="Stack Overflow profile"><i class="fa-brands fa-stack-overflow"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER — loaded dynamically
+  ═══════════════════════════════════════ -->
+  <div id="footer-container"></div>
+
+  <!-- ═══════════════════════════════════════
+       SCRIPTS
+  ═══════════════════════════════════════ -->
+  <script src="js/components.js"></script>
+  <script src="js/headerfooter.js"></script>
+  <script src="js/index.js"></script>
+
+</body>
+</html>

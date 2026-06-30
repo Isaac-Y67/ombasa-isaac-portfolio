@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- ═══════════════════════════════════════
+       PRIMARY SEO TAGS
+  ═══════════════════════════════════════ -->
+  <title>Projects — Ombasa Isaac | Full-Stack Developer Portfolio</title>
+  <meta name="description" content="Explore projects by Ombasa Isaac — Full-Stack Software Developer. Web applications, AI/ML tools, security utilities, and open-source contributions." />
+  <meta name="keywords" content="Ombasa Isaac, Projects, Portfolio, Full-Stack Developer, Web Development, AI, ML, Security, Open Source" />
+  <meta name="author" content="Ombasa Isaac" />
+  <link rel="canonical" href="https://ombasaisaac.dev/projects.html" />
+  <meta name="robots" content="index, follow" />
+  
+  <!-- ═══════════════════════════════════════
+       OPEN GRAPH / SOCIAL MEDIA
+  ═══════════════════════════════════════ -->
+  <meta property="og:title" content="Projects — Ombasa Isaac | Full-Stack Developer Portfolio" />
+  <meta property="og:description" content="Explore projects by Ombasa Isaac — Full-Stack Software Developer. Web applications, AI/ML tools, and security utilities." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ombasaisaac.dev/projects.html" />
+  <meta property="og:image" content="https://ombasaisaac.dev/assets/3.jpg" />
+  
+  <!-- ═══════════════════════════════════════
+       TWITTER CARDS
+  ═══════════════════════════════════════ -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Projects — Ombasa Isaac | Full-Stack Developer Portfolio" />
+  <meta name="twitter:description" content="Explore projects by Ombasa Isaac — Full-Stack Software Developer." />
+  <meta name="twitter:image" content="https://ombasaisaac.dev/assets/3.jpg" />
+  
+  <!-- ═══════════════════════════════════════
+       THEME COLOR
+  ═══════════════════════════════════════ -->
+  <meta name="theme-color" content="#00d4aa" />
+  
+  <!-- ═══════════════════════════════════════
+       FONTS & ICONS
+  ═══════════════════════════════════════ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Fraunces:ital,opsz,wght@1,9..144,300;1,9..144,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- ═══════════════════════════════════════
+       STYLES
+  ═══════════════════════════════════════ -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/projects.css" />
+
+  <!-- ═══════════════════════════════════════
+       JSON-LD STRUCTURED DATA
+  ═══════════════════════════════════════ -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Projects — Ombasa Isaac",
+      "description": "A collection of projects built by Ombasa Isaac — Full-Stack Software Developer.",
+      "url": "https://ombasaisaac.dev/projects.html",
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "CreativeWork",
+              "name": "AI Conversational Chatbot",
+              "description": "Production-grade AI assistant with multi-turn context, intent detection, and REST API.",
+              "url": "https://ombasaisaac.dev/projects/ai-chatbot"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "CreativeWork",
+              "name": "Task Management App",
+              "description": "Full-stack Kanban board with drag-and-drop, user auth, and real-time updates.",
+              "url": "https://ombasaisaac.dev/projects/task-manager"
+            }
+          }
+        ]
+      }
+    }
+  </script>
+
+</head>
+<body>
+
+  <!-- Skip link -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Scroll progress bar -->
+  <div id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════
+       HEADER — loaded dynamically
+  ═══════════════════════════════════════ -->
+  <div id="header-container"></div>
+
+  <!-- ═══════════════════════════════════════
+       MAIN CONTENT
+  ═══════════════════════════════════════ -->
+  <main id="main-content" tabindex="-1">
+
+    <!-- ═══════════════════════════════════════
+         SECTION 1 — PAGE HERO
+    ═══════════════════════════════════════ -->
+    <section class="pj-hero" id="pj-hero" aria-label="Projects introduction">
+      <div class="pj-hero__grid-bg" aria-hidden="true"></div>
+      <div class="pj-hero__orb pj-hero__orb--1" aria-hidden="true"></div>
+      <div class="pj-hero__orb pj-hero__orb--2" aria-hidden="true"></div>
+
+      <div class="pj-hero__inner">
+        <nav class="pj-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+          <span aria-current="page">Projects</span>
+        </nav>
+
+        <p class="pj-eyebrow">
+          <span class="status-dot" aria-hidden="true"><span class="status-ping"></span></span>
+          My work speaks for itself
+        </p>
+
+        <h1 class="pj-hero__title">
+          Things I've<br><em>built</em> &amp; shipped
+        </h1>
+
+        <p class="pj-hero__sub">
+          A comprehensive collection of projects spanning full-stack web applications,
+          AI &amp; machine learning tools, cybersecurity utilities, and open-source contributions.
+          Each one built with purpose, precision, and care.
+        </p>
+
+        <div class="pj-hero__actions">
+          <a href="#projects-grid" class="pj-cta-primary">
+            <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+            Browse All Projects
+          </a>
+          <a href="https://github.com/Isaac-Y67" class="pj-cta-ghost" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+            View on GitHub
+          </a>
+        </div>
+
+        <!-- Quick filters in hero -->
+        <div class="pj-hero__chips">
+          <span class="pj-chip pj-chip--active" data-filter="all">All Projects</span>
+          <span class="pj-chip" data-filter="web">Web Dev</span>
+          <span class="pj-chip" data-filter="ai">AI / ML</span>
+          <span class="pj-chip" data-filter="security">Security</span>
+          <span class="pj-chip" data-filter="devops">DevOps</span>
+          <span class="pj-chip" data-filter="mobile">Mobile</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         SECTION 2 — STATS BAR
+    ═══════════════════════════════════════ -->
+    <div class="pj-stats-bar" aria-label="Project statistics">
+      <div class="pj-stats-bar__inner">
+        <div class="pj-stat">
+          <span class="pj-stat__n" data-count="20">0</span><span class="pj-stat__n">+</span>
+          <span class="pj-stat__l">Total Projects</span>
+        </div>
+        <div class="pj-stat-divider" aria-hidden="true"></div>
+        <div class="pj-stat">
+          <span class="pj-stat__n" data-count="8">0</span><span class="pj-stat__n">+</span>
+          <span class="pj-stat__l">Live &amp; Deployed</span>
+        </div>
+        <div class="pj-stat-divider" aria-hidden="true"></div>
+        <div class="pj-stat">
+          <span class="pj-stat__n" data-count="15">0</span><span class="pj-stat__n">+</span>
+          <span class="pj-stat__l">Open Source PRs</span>
+        </div>
+        <div class="pj-stat-divider" aria-hidden="true"></div>
+        <div class="pj-stat">
+          <span class="pj-stat__n" data-count="200">0</span><span class="pj-stat__n">+</span>
+          <span class="pj-stat__l">GitHub Stars</span>
+        </div>
+        <div class="pj-stat-divider" aria-hidden="true"></div>
+        <div class="pj-stat">
+          <span class="pj-stat__n" data-count="12">0</span><span class="pj-stat__n">+</span>
+          <span class="pj-stat__l">Tech Stacks Used</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+         SECTION 3 — FEATURED / SPOTLIGHT PROJECT
+    ═══════════════════════════════════════ -->
+    <section class="pj-spotlight" id="featured" aria-labelledby="spotlight-heading">
+      <div class="pj-inner">
+        <div class="pj-section-top reveal">
+          <p class="pj-eyebrow"><i class="fa-solid fa-star" aria-hidden="true"></i>&nbsp;Featured Work</p>
+          <h2 class="pj-section-title" id="spotlight-heading">Spotlight <em>project</em></h2>
+        </div>
+
+        <div class="pj-spotlight__card reveal">
+          <!-- Left: preview -->
+          <div class="pj-spotlight__preview">
+            <div class="pj-spotlight__preview-inner">
+              <div class="pj-spotlight__preview-grid" aria-hidden="true"></div>
+              <i class="fa-solid fa-robot pj-spotlight__preview-icon" aria-hidden="true"></i>
+              <div class="pj-spotlight__preview-glow" aria-hidden="true"></div>
+            </div>
+            <div class="pj-spotlight__badges">
+              <span class="pj-badge pj-badge--live">
+                <span class="pj-badge__dot" aria-hidden="true"></span>
+                Live
+              </span>
+              <span class="pj-badge pj-badge--featured">Featured</span>
+            </div>
+          </div>
+
+          <!-- Right: info -->
+          <div class="pj-spotlight__info">
+            <div class="pj-spotlight__meta">
+              <span class="pj-spotlight__cat">AI / ML</span>
+              <span class="pj-spotlight__year">2024</span>
+            </div>
+
+            <h3 class="pj-spotlight__title">AI Conversational Chatbot</h3>
+
+            <p class="pj-spotlight__desc">
+              A production-grade conversational AI assistant powered by Python, NLP pipelines,
+              and the OpenAI API. Supports multi-turn context, intent detection, entity extraction,
+              sentiment analysis, and seamless REST API integration. Handles 1,000+ concurrent
+              conversations with sub-200ms response times.
+            </p>
+
+            <div class="pj-spotlight__highlights">
+              <div class="pj-spotlight__highlight">
+                <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                <span>&lt;200ms average response time</span>
+              </div>
+              <div class="pj-spotlight__highlight">
+                <i class="fa-solid fa-users" aria-hidden="true"></i>
+                <span>1,000+ concurrent users supported</span>
+              </div>
+              <div class="pj-spotlight__highlight">
+                <i class="fa-solid fa-brain" aria-hidden="true"></i>
+                <span>Multi-turn context memory</span>
+              </div>
+              <div class="pj-spotlight__highlight">
+                <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                <span>Rate limiting &amp; abuse prevention</span>
+              </div>
+            </div>
+
+            <div class="pj-spotlight__tags">
+              <span>Python</span><span>FastAPI</span><span>OpenAI API</span>
+              <span>NLP</span><span>Redis</span><span>Docker</span><span>PostgreSQL</span>
+            </div>
+
+            <div class="pj-spotlight__actions">
+              <a href="#" class="pj-cta-primary" target="_blank" rel="noopener noreferrer">
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                Live Demo
+              </a>
+              <a href="https://github.com/Isaac-Y67" class="pj-cta-ghost" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                Source Code
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         SECTION 4 — ALL PROJECTS (FILTERABLE GRID)
+    ═══════════════════════════════════════ -->
+    <section class="pj-grid-section" id="projects-grid" aria-labelledby="all-projects-heading">
+      <div class="pj-inner">
+
+        <div class="pj-section-top pj-section-top--row reveal">
+          <div>
+            <p class="pj-eyebrow">All Work</p>
+            <h2 class="pj-section-title" id="all-projects-heading">Complete <em>portfolio</em></h2>
+            <p class="pj-section-sub">Every project I've built — filter by category or search by name.</p>
+          </div>
+
+          <!-- Search input -->
+          <div class="pj-search-wrap">
+            <i class="fa-solid fa-magnifying-glass pj-search-icon" aria-hidden="true"></i>
+            <input
+              type="search"
+              id="projectSearch"
+              class="pj-search"
+              placeholder="Search projects…"
+              aria-label="Search projects by name or technology"
+              autocomplete="off"
+            />
+            <button class="pj-search-clear" id="searchClear" aria-label="Clear search" type="button" hidden>
+              <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Filter bar -->
+        <div class="pj-filters reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="pj-filter pj-filter--active" role="tab" aria-selected="true" data-filter="all" type="button">
+            <i class="fa-solid fa-grip" aria-hidden="true"></i> All
+            <span class="pj-filter__count" id="count-all">12</span>
+          </button>
+          <button class="pj-filter" role="tab" aria-selected="false" data-filter="web" type="button">
+            <i class="fa-solid fa-globe" aria-hidden="true"></i> Web
+            <span class="pj-filter__count" id="count-web">5</span>
+          </button>
+          <button class="pj-filter" role="tab" aria-selected="false" data-filter="ai" type="button">
+            <i class="fa-solid fa-brain" aria-hidden="true"></i> AI / ML
+            <span class="pj-filter__count" id="count-ai">3</span>
+          </button>
+          <button class="pj-filter" role="tab" aria-selected="false" data-filter="security" type="button">
+            <i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Security
+            <span class="pj-filter__count" id="count-security">2</span>
+          </button>
+          <button class="pj-filter" role="tab" aria-selected="false" data-filter="devops" type="button">
+            <i class="fa-brands fa-docker" aria-hidden="true"></i> DevOps
+            <span class="pj-filter__count" id="count-devops">1</span>
+          </button>
+          <button class="pj-filter" role="tab" aria-selected="false" data-filter="mobile" type="button">
+            <i class="fa-solid fa-mobile-screen" aria-hidden="true"></i> Mobile
+            <span class="pj-filter__count" id="count-mobile">1</span>
+          </button>
+        </div>
+
+        <!-- Sort + view toggle -->
+        <div class="pj-toolbar reveal">
+          <div class="pj-sort">
+            <label for="projectSort" class="pj-sort__label">Sort by:</label>
+            <select id="projectSort" class="pj-sort__select" aria-label="Sort projects">
+              <option value="newest">Newest First</option>
+              <option value="oldest">Oldest First</option>
+              <option value="az">A → Z</option>
+            </select>
+          </div>
+          <div class="pj-view-toggle" role="group" aria-label="View toggle">
+            <button class="pj-view-btn pj-view-btn--active" id="viewGrid" aria-label="Grid view" type="button" aria-pressed="true">
+              <i class="fa-solid fa-grip" aria-hidden="true"></i>
+            </button>
+            <button class="pj-view-btn" id="viewList" aria-label="List view" type="button" aria-pressed="false">
+              <i class="fa-solid fa-list" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- No results state -->
+        <div class="pj-no-results" id="noResults" hidden aria-live="polite">
+          <i class="fa-solid fa-folder-open" aria-hidden="true"></i>
+          <h3>No projects found</h3>
+          <p>Try a different filter or search term.</p>
+          <button class="pj-cta-ghost" id="resetFilters" type="button">Clear Filters</button>
+        </div>
+
+        <!-- Projects grid -->
+        <div class="pj-grid" id="projectsGrid">
+
+          <!-- ── AI CHATBOT ── -->
+          <article class="pj-card reveal"
+            data-category="ai"
+            data-year="2024"
+            data-title="ai chatbot"
+            data-tags="python nlp openai fastapi redis docker postgresql">
+            <div class="pj-card__img" style="background:linear-gradient(140deg,#061610 0%,#0a2018 100%)">
+              <div class="pj-card__icon-wrap"><i class="fa-solid fa-robot" aria-hidden="true"></i></div>
+              <div class="pj-card__badges">
+                <span class="pj-badge pj-badge--live"><span class="pj-badge__dot"></span>Live</span>
+                <span class="pj-badge pj-badge--featured">Featured</span>
+              </div>
+              <div class="pj-card__overlay">
+                <a href="#" class="pj-card__link-btn" target="_blank" rel="noopener noreferrer" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                <a href="https://github.com/Isaac-Y67" class="pj-card__link-btn pj-card__link-btn--secondary" target="_blank" rel="noopener noreferrer" aria-label="Source code"><i class="fa-brands fa-github"></i> Code</a>
+              </div>
+            </div>
+            <div class="pj-card__body">
+              <div class="pj-card__top">
+                <div class="pj-card__tags">
+                  <span class="pj-card__tag">Python</span>
+                  <span class="pj-card__tag">OpenAI</span>
+                  <span class="pj-card__tag">NLP</span>
+                </div>
+                <span class="pj-card__year">2024</span>
+              </div>
+              <h3 class="pj-card__title">AI Conversational Chatbot</h3>
+              <p class="pj-card__desc">Production-grade AI assistant with multi-turn context, intent detection, and REST API. Handles 1,000+ concurrent users.</p>
+              <div class="pj-card__footer">
+                <div class="pj-card__stats">
+                  <span class="pj-card__stat"><i class="fa-brands fa-github" aria-hidden="true"></i> 120 stars</span>
+                  <span class="pj-card__stat"><i class="fa-solid fa-code-branch" aria-hidden="true"></i> 18 forks</span>
+                </div>
+                <a href="#pj-modal" class="pj-card__more" data-project="chatbot" aria-label="View AI Chatbot details">Details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ── TASK MANAGER ── -->
+          <article class="pj-card reveal"
+            data-category="web"
+            data-year="2024"
+            data-title="task management app"
+            data-tags="react nodejs mongodb websocket kanban">
+            <div class="pj-card__img" style="background:linear-gradient(140deg,#060c1a 0%,#0a1428 100%)">
+              <div class="pj-card__icon-wrap"><i class="fa-solid fa-list-check" aria-hidden="true"></i></div>
+              <div class="pj-card__badges">
+                <span class="pj-badge pj-badge--live"><span class="pj-badge__dot"></span>Live</span>
+              </div>
+              <div class="pj-card__overlay">
+                <a href="#" class="pj-card__link-btn" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                <a href="https://github.com/Isaac-Y67" class="pj-card__link-btn pj-card__link-btn--secondary" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+              </div>
+            </div>
+            <div class="pj-card__body">
+              <div class="pj-card__top">
+                <div class="pj-card__tags">
+                  <span class="pj-card__tag">React</span>
+                  <span class="pj-card__tag">Node.js</span>
+                  <span class="pj-card__tag">MongoDB</span>
+                </div>
+                <span class="pj-card__year">2024</span>
+              </div>
+              <h3 class="pj-card__title">Task Management App</h3>
+              <p class="pj-card__desc">Full-stack Kanban board with drag-and-drop, user auth, real-time WebSocket updates, and team collaboration features.</p>
+              <div class="pj-card__footer">
+                <div class="pj-card__stats">
+                  <span class="pj-card__stat"><i class="fa-brands fa-github" aria-hidden="true"></i> 45 stars</span>
+                  <span class="pj-card__stat"><i class="fa-solid fa-code-branch" aria-hidden="true"></i> 8 forks</span>
+                </div>
+                <a href="#pj-modal" class="pj-card__more" data-project="taskmanager">Details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ── ML PRICE PREDICTOR ── -->
+          <article class="pj-card reveal"
+            data-category="ai"
+            data-year="2024"
+            data-title="ml price predictor"
+            data-tags="python sklearn pandas plotly regression ml">
+            <div class="pj-card__img" style="background:linear-gradient(140deg,#061612 0%,#081a14 100%)">
+              <div class="pj-card__icon-wrap"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
+              <div class="pj-card__badges">
+                <span class="pj-badge pj-badge--wip">WIP</span>
+              </div>
+              <div class="pj-card__overlay">
+                <a href="#" class="pj-card__link-btn" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                <a href="https://github.com/Isaac-Y67" class="pj-card__link-btn pj-card__link-btn--secondary" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+              </div>
+            </div>
+            <div class="pj-card__body">
+              <div class="pj-card__top">
+                <div class="pj-card__tags">
+                  <span class="pj-card__tag">Python</span>
+                  <span class="pj-card__tag">scikit-learn</span>
+                  <span class="pj-card__tag">Plotly</span>
+                </div>
+                <span class="pj-card__year">2024</span>
+              </div>
+              <h3 class="pj-card__title">ML Price Predictor</h3>
+              <p class="pj-card__desc">Machine learning model for housing price prediction using regression algorithms, feature engineering, and interactive Plotly charts.</p>
+              <div class="pj-card__footer">
+                <div class="pj-card__stats">
+                  <span class="pj-card__stat"><i class="fa-brands fa-github" aria-hidden="true"></i> 32 stars</span>
+                  <span class="pj-card__stat"><i class="fa-solid fa-code-branch" aria-hidden="true"></i> 5 forks</span>
+                </div>
+                <a href="#pj-modal" class="pj-card__more" data-project="mlpredictor">Details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ── PORTFOLIO WEBSITE ── -->
+          <article class="pj-card reveal"
+            data-category="web"
+            data-year="2024"
+            data-title="portfolio website"
+            data-tags="html css javascript responsive animations">
+            <div class="pj-card__img" style="background:linear-gradient(140deg,#060e1e 0%,#0c1630 100%)">
+              <div class="pj-card__icon-wrap"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
+              <div class="pj-card__badges">
+                <span class="pj-badge pj-badge--live"><span class="pj-badge__dot"></span>Live</span>
+              </div>
+              <div class="pj-card__overlay">
+                <a href="#" class="pj-card__link-btn" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                <a href="https://github.com/Isaac-Y67" class="pj-card__link-btn pj-card__link-btn--secondary" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+              </div>
+            </div>
+            <div class="pj-card__body">
+              <div class="pj-card__top">
+                <div class="pj-card__tags">
+                  <span class="pj-card__tag">HTML5</span>
+                  <span class="pj-card__tag">CSS3</span>
+                  <span class="pj-card__tag">JavaScript</span>
+                </div>
+                <span class="pj-card__year">2024</span>
+              </div>
+              <h3 class="pj-card__title">Developer Portfolio</h3>
+              <p class="pj-card__desc">Fully responsive personal portfolio — dark/light theme, typewriter effects, scroll animations, and mobile-first design system.</p>
+              <div class="pj-card__footer">
+                <div class="pj-card__stats">
+                  <span class="pj-card__stat"><i class="fa-brands fa-github" aria-hidden="true"></i> 28 stars</span>
+                  <span class="pj-card__stat"><i class="fa-solid fa-code-branch" aria-hidden="true"></i> 12 forks</span>
+                </div>
+                <a href="#pj-modal" class="pj-card__more" data-project="portfolio">Details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ── PASSWORD MANAGER ── -->
+          <article class="pj-card reveal"
+            data-category="security"
+            data-year="2023"
+            data-title="password manager"
+            data-tags="python flask aes256 encryption sqlite security">
+            <div class="pj-card__img" style="background:linear-gradient(140deg,#140c04 0%,#1e1008 100%)">
+              <div class="pj-card__icon-wrap"><i class="fa-solid fa-lock" aria-hidden="true"></i></div>
+              <div class="pj-card__badges">
+                <span class="pj-badge pj-badge--live"><span class="pj-badge__dot"></span>Live</span>
+              </div>
+              <div class="pj-card__overlay">
+                <a href="#" class="pj-card__link-btn" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                <a href="https://github.com/Isaac-Y67" class="pj-card__link-btn pj-card__link-btn--secondary" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+              </div>
+            </div>
+            <div class="pj-card__body">
+              <div class="pj-card__top">
+                <div class="pj-card__tags">
+                  <span class="pj-card__tag">Python</span>
+                  <span class="pj-card__tag">AES-256</span>
+                  <span class="pj-card__tag">Flask</span>
+                </div>
+                <span class="pj-card__year">2023</span>
+              </div>
+              <h3 class="pj-card__title">Password Manager</h3>
+              <p class="pj-card__desc">Secure CLI + web password manager with AES-256 encryption, master password hashing with bcrypt, and an optional Flask web interface.</p>
+              <div class="pj-card__footer">
+                <div class="pj-card__stats">
+                  <span class="pj-card__stat"><i class="fa-brands fa-github" aria-hidden="true"></i> 55 stars</span>
+                  <span class="pj-card__stat"><i class="fa-solid fa-code-branch" aria-hidden="true"></i> 9 forks</span>
+                </div>
+                <a href="#pj-modal" class="pj-card__more" data-project="password">Details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ── WEATHER APP ── -->
+          <article class="pj-card reveal"
+            data-category="web"
+            data-year="2023"
+            data-title="weather app"
+            data-tags="javascript rest api css geolocation openweather">
+            <div class="pj-card__img" style="background:linear-gradient(140deg,#060c1c 0%,#081422 100%)">
+              <div class="pj-card__icon-wrap"><i class="fa-solid fa-cloud-sun" aria-hidden="true"></i></div>
+              <div class="pj-card__badges">
+                <span class="pj-badge pj-badge--live"><span class="pj-badge__dot"></span>Live</span>
+              </div>
+              <div class="pj-card__overlay">
+                <a href="#" class="pj-card__link-btn" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                <a href="https://github.com/Isaac-Y67" class="pj-card__link-btn pj-card__link-btn--secondary" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+              </div>
+            </div>
+            <div class="pj-card__body">
+              <div class="pj-card__top">
+                <div class="pj-card__tags">
+                  <span class="pj-card__tag">JavaScript</span>
+                  <span class="pj-card__tag">REST API</span>
+                  <span class="pj-card__tag">CSS3</span>
+                </div>
+                <span class="pj-card__year">2023</span>
+              </div>
+              <h3 class="pj-card__title">Weather Dashboard</h3>
+              <p class="pj-card__desc">Real-time weather dashboard using the OpenWeather API. Features geolocation, animated icons, 5-day forecast, and multiple unit systems.</p>
+              <div class="pj-card__footer">
+                <div class="pj-card__stats">
+                  <span class="pj-card__stat"><i class="fa-brands fa-github" aria-hidden="true"></i> 19 stars</span>
+                  <span class="pj-card__stat"><i class="fa-solid fa-code-branch" aria-hidden="true"></i> 4 forks</span>
+                </div>
+                <a href="#pj-modal" class="pj-card__more" data-project="weather">Details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ── E-COMMERCE PLATFORM ── -->
+          <article class="pj-card reveal"
+            data-category="web"
+            data-year="2024"
+            data-title="e-commerce platform"
+            data-tags="nextjs stripe postgres tailwind react nodejs">
+            <div class="pj-card__img" style="background:linear-gradient(140deg,#060e14 0%,#0a161e 100%)">
+              <div class="pj-card__icon-wrap"><i class="fa-solid fa-store" aria-hidden="true"></i></div>
+              <div class="pj-card__badges">
+                <span class="pj-badge pj-badge--live"><span class="pj-badge__dot"></span>Live</span>
+              </div>
+              <div class="pj-card__overlay">
+                <a href="#" class="pj-card__link-btn" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                <a href="https://github.com/Isaac-Y67" class="pj-card__link-btn pj-card__link-btn--secondary" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+              </div>
+            </div>
+            <div class="pj-card__body">
+              <div class="pj-card__top">
+                <div class="pj-card__tags">
+                  <span class="pj-card__tag">Next.js</span>
+                  <span class="pj-card__tag">Stripe</span>
+                  <span class="pj-card__tag">PostgreSQL</span>
+                </div>
+                <span class="pj-card__year">2024</span>
+              </div>
+              <h3 class="pj-card__title">E-Commerce Platform</h3>
+              <p class="pj-card__desc">Full-featured e-commerce platform with Stripe payments, inventory management, order tracking, and an admin dashboard. 500+ users at launch.</p>
+              <div class="pj-card__footer">
+                <div class="pj-card__stats">
+                  <span class="pj-card__stat"><i class="fa-brands fa-github" aria-hidden="true"></i> 62 stars</span>
+                  <span class="pj-card__stat"><i class="fa-solid fa-code-branch" aria-hidden="true"></i> 14 forks</span>
+                </div>
+                <a href="#pj-modal" class="pj-card__more" data-project="ecommerce">Details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ── NETWORK SCANNER ── -->
+          <article class="pj-card reveal"
+            data-category="security"
+            data-year="2023"
+            data-title="network scanner"
+            data-tags="python nmap socket cybersecurity networking cli">
+            <div class="pj-card__img" style="background:linear-gradient(140deg,#0c0c04 0%,#161408 100%)">
+              <div class="pj-card__icon-wrap"><i class="fa-solid fa-network-wired" aria-hidden="true"></i></div>
+              <div class="pj-card__badges">
+                <span class="pj-badge pj-badge--archived">Archived</span>
+              </div>
+              <div class="pj-card__overlay">
+                <a href="https://github.com/Isaac-Y67" class="pj-card__link-btn pj-card__link-btn--secondary" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+              </div>
+            </div>
+            <div class="pj-card__body">
+              <div class="pj-card__top">
+                <div class="pj-card__tags">
+                  <span class="pj-card__tag">Python</span>
+                  <span class="pj-card__tag">Nmap</span>
+                  <span class="pj-card__tag">Sockets</span>
+                </div>
+                <span class="pj-card__year">2023</span>
+              </div>
+              <h3 class="pj-card__title">Network Port Scanner</h3>
+              <p class="pj-card__desc">CLI-based network scanner for port discovery, service detection, and basic vulnerability fingerprinting using Python sockets and Nmap.</p>
+              <div class="pj-card__footer">
+                <div class="pj-card__stats">
+                  <span class="pj-card__stat"><i class="fa-brands fa-github" aria-hidden="true"></i> 23 stars</span>
+                  <span class="pj-card__stat"><i class="fa-solid fa-code-branch" aria-hidden="true"></i> 6 forks</span>
+                </div>
+                <a href="#pj-modal" class="pj-card__more" data-project="scanner">Details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ── CI/CD PIPELINE ── -->
+          <article class="pj-card reveal"
+            data-category="devops"
+            data-year="2024"
+            data-title="cicd pipeline template"
+            data-tags="github actions docker aws cicd devops yaml">
+            <div class="pj-card__img" style="background:linear-gradient(140deg,#060e10 0%,#0a1418 100%)">
+              <div class="pj-card__icon-wrap"><i class="fa-solid fa-infinity" aria-hidden="true"></i></div>
+              <div class="pj-card__badges">
+                <span class="pj-badge pj-badge--live"><span class="pj-badge__dot"></span>Active</span>
+              </div>
+              <div class="pj-card__overlay">
+                <a href="https://github.com/Isaac-Y67" class="pj-card__link-btn pj-card__link-btn--secondary" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Template</a>
+              </div>
+            </div>
+            <div class="pj-card__body">
+              <div class="pj-card__top">
+                <div class="pj-card__tags">
+                  <span class="pj-card__tag">GitHub Actions</span>
+                  <span class="pj-card__tag">Docker</span>
+                  <span class="pj-card__tag">AWS</span>
+                </div>
+                <span class="pj-card__year">2024</span>
+              </div>
+              <h3 class="pj-card__title">CI/CD Pipeline Template</h3>
+              <p class="pj-card__desc">Production-ready GitHub Actions workflow template with automated testing, Docker build &amp; push, and zero-downtime AWS EC2 deployment.</p>
+              <div class="pj-card__footer">
+                <div class="pj-card__stats">
+                  <span class="pj-card__stat"><i class="fa-brands fa-github" aria-hidden="true"></i> 41 stars</span>
+                  <span class="pj-card__stat"><i class="fa-solid fa-code-branch" aria-hidden="true"></i> 22 forks</span>
+                </div>
+                <a href="#pj-modal" class="pj-card__more" data-project="cicd">Details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ── STUDY TRACKER ── -->
+          <article class="pj-card reveal"
+            data-category="mobile"
+            data-year="2023"
+            data-title="study tracker mobile app"
+            data-tags="react native expo nodejs mongodb mobile ios android">
+            <div class="pj-card__img" style="background:linear-gradient(140deg,#08060e 0%,#10091a 100%)">
+              <div class="pj-card__icon-wrap"><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i></div>
+              <div class="pj-card__badges">
+                <span class="pj-badge pj-badge--wip">Beta</span>
+              </div>
+              <div class="pj-card__overlay">
+                <a href="#" class="pj-card__link-btn" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Beta</a>
+                <a href="https://github.com/Isaac-Y67" class="pj-card__link-btn pj-card__link-btn--secondary" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+              </div>
+            </div>
+            <div class="pj-card__body">
+              <div class="pj-card__top">
+                <div class="pj-card__tags">
+                  <span class="pj-card__tag">React Native</span>
+                  <span class="pj-card__tag">Expo</span>
+                  <span class="pj-card__tag">MongoDB</span>
+                </div>
+                <span class="pj-card__year">2023</span>
+              </div>
+              <h3 class="pj-card__title">Study Tracker App</h3>
+              <p class="pj-card__desc">Cross-platform mobile app for tracking study sessions, setting goals, and visualising learning progress with charts and streaks.</p>
+              <div class="pj-card__footer">
+                <div class="pj-card__stats">
+                  <span class="pj-card__stat"><i class="fa-brands fa-github" aria-hidden="true"></i> 14 stars</span>
+                  <span class="pj-card__stat"><i class="fa-solid fa-code-branch" aria-hidden="true"></i> 3 forks</span>
+                </div>
+                <a href="#pj-modal" class="pj-card__more" data-project="studytracker">Details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ── BLOG API ── -->
+          <article class="pj-card reveal"
+            data-category="web"
+            data-year="2023"
+            data-title="restful blog api"
+            data-tags="nodejs express postgresql jwt authentication rest api">
+            <div class="pj-card__img" style="background:linear-gradient(140deg,#060e0e 0%,#0a1414 100%)">
+              <div class="pj-card__icon-wrap"><i class="fa-solid fa-plug" aria-hidden="true"></i></div>
+              <div class="pj-card__badges">
+                <span class="pj-badge pj-badge--live"><span class="pj-badge__dot"></span>Live</span>
+              </div>
+              <div class="pj-card__overlay">
+                <a href="#" class="pj-card__link-btn" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Docs</a>
+                <a href="https://github.com/Isaac-Y67" class="pj-card__link-btn pj-card__link-btn--secondary" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+              </div>
+            </div>
+            <div class="pj-card__body">
+              <div class="pj-card__top">
+                <div class="pj-card__tags">
+                  <span class="pj-card__tag">Node.js</span>
+                  <span class="pj-card__tag">Express</span>
+                  <span class="pj-card__tag">PostgreSQL</span>
+                </div>
+                <span class="pj-card__year">2023</span>
+              </div>
+              <h3 class="pj-card__title">RESTful Blog API</h3>
+              <p class="pj-card__desc">Production-ready REST API with JWT authentication, role-based access, rate limiting, input validation, pagination, and full Swagger docs.</p>
+              <div class="pj-card__footer">
+                <div class="pj-card__stats">
+                  <span class="pj-card__stat"><i class="fa-brands fa-github" aria-hidden="true"></i> 36 stars</span>
+                  <span class="pj-card__stat"><i class="fa-solid fa-code-branch" aria-hidden="true"></i> 10 forks</span>
+                </div>
+                <a href="#pj-modal" class="pj-card__more" data-project="blogapi">Details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ── QUIZ PLATFORM ── -->
+          <article class="pj-card reveal"
+            data-category="web"
+            data-year="2022"
+            data-title="quiz platform"
+            data-tags="react firebase javascript quiz gamification">
+            <div class="pj-card__img" style="background:linear-gradient(140deg,#0a0608 0%,#140a10 100%)">
+              <div class="pj-card__icon-wrap"><i class="fa-solid fa-circle-question" aria-hidden="true"></i></div>
+              <div class="pj-card__badges">
+                <span class="pj-badge pj-badge--archived">Archived</span>
+              </div>
+              <div class="pj-card__overlay">
+                <a href="#" class="pj-card__link-btn" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                <a href="https://github.com/Isaac-Y67" class="pj-card__link-btn pj-card__link-btn--secondary" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+              </div>
+            </div>
+            <div class="pj-card__body">
+              <div class="pj-card__top">
+                <div class="pj-card__tags">
+                  <span class="pj-card__tag">React</span>
+                  <span class="pj-card__tag">Firebase</span>
+                  <span class="pj-card__tag">JavaScript</span>
+                </div>
+                <span class="pj-card__year">2022</span>
+              </div>
+              <h3 class="pj-card__title">Quiz &amp; Learning Platform</h3>
+              <p class="pj-card__desc">Interactive quiz platform with gamification, leaderboards, timed challenges, and real-time score tracking using Firebase Realtime DB.</p>
+              <div class="pj-card__footer">
+                <div class="pj-card__stats">
+                  <span class="pj-card__stat"><i class="fa-brands fa-github" aria-hidden="true"></i> 17 stars</span>
+                  <span class="pj-card__stat"><i class="fa-solid fa-code-branch" aria-hidden="true"></i> 5 forks</span>
+                </div>
+                <a href="#pj-modal" class="pj-card__more" data-project="quiz">Details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /.pj-grid -->
+
+        <!-- Load more -->
+        <div class="pj-load-more reveal">
+          <button class="pj-cta-ghost" id="loadMoreBtn" type="button">
+            <i class="fa-solid fa-plus" aria-hidden="true"></i>
+            Load More Projects
+          </button>
+          <p class="pj-load-more__note">Showing all 12 projects · <a href="https://github.com/Isaac-Y67" target="_blank" rel="noopener noreferrer">See all on GitHub <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         SECTION 5 — GITHUB ACTIVITY
+    ═══════════════════════════════════════ -->
+    <section class="pj-github" id="github" aria-labelledby="github-heading">
+      <div class="pj-inner pj-inner--center">
+        <div class="pj-section-top reveal">
+          <p class="pj-eyebrow"><i class="fa-brands fa-github" aria-hidden="true"></i>&nbsp;Open Source</p>
+          <h2 class="pj-section-title" id="github-heading">GitHub <em>activity</em></h2>
+          <p class="pj-section-sub">Contributing to the open-source community — one commit at a time.</p>
+        </div>
+
+        <div class="pj-github__grid">
+          <div class="pj-github__card reveal">
+            <div class="pj-github__card-icon"><i class="fa-solid fa-code-commit" aria-hidden="true"></i></div>
+            <div class="pj-github__card-n" data-count="340">0</div>
+            <div class="pj-github__card-l">Commits this year</div>
+          </div>
+          <div class="pj-github__card reveal">
+            <div class="pj-github__card-icon"><i class="fa-solid fa-code-pull-request" aria-hidden="true"></i></div>
+            <div class="pj-github__card-n" data-count="47">0</div>
+            <div class="pj-github__card-l">Pull requests merged</div>
+          </div>
+          <div class="pj-github__card reveal">
+            <div class="pj-github__card-icon"><i class="fa-regular fa-star" aria-hidden="true"></i></div>
+            <div class="pj-github__card-n" data-count="200">0</div>
+            <div class="pj-github__card-l">Stars earned</div>
+          </div>
+          <div class="pj-github__card reveal">
+            <div class="pj-github__card-icon"><i class="fa-solid fa-fire" aria-hidden="true"></i></div>
+            <div class="pj-github__card-n" data-count="89">0</div>
+            <div class="pj-github__card-l">Day longest streak</div>
+          </div>
+        </div>
+
+        <!-- Contribution graph -->
+        <div class="pj-contrib reveal" aria-label="GitHub contribution graph">
+          <div class="pj-contrib__label">Contribution activity — Last 12 months</div>
+          <div class="pj-contrib__graph" id="contribGraph" aria-hidden="true"></div>
+          <div class="pj-contrib__legend" aria-hidden="true">
+            <span>Less</span>
+            <span class="pj-contrib__cell pj-contrib__cell--0"></span>
+            <span class="pj-contrib__cell pj-contrib__cell--1"></span>
+            <span class="pj-contrib__cell pj-contrib__cell--2"></span>
+            <span class="pj-contrib__cell pj-contrib__cell--3"></span>
+            <span class="pj-contrib__cell pj-contrib__cell--4"></span>
+            <span>More</span>
+          </div>
+        </div>
+
+        <div class="pj-github__cta reveal">
+          <a href="https://github.com/Isaac-Y67" class="pj-cta-primary" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+            Follow on GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         SECTION 6 — TECH CLOUD
+    ═══════════════════════════════════════ -->
+    <section class="pj-techcloud" id="techcloud" aria-labelledby="tech-heading">
+      <div class="pj-inner pj-inner--center">
+        <div class="pj-section-top reveal">
+          <p class="pj-eyebrow">Technologies</p>
+          <h2 class="pj-section-title" id="tech-heading">Tools used across <em>projects</em></h2>
+        </div>
+
+        <div class="pj-techcloud__grid reveal">
+          <div class="pj-tech-item"><i class="fa-brands fa-html5" style="color:#e44d26"></i><span>HTML5</span></div>
+          <div class="pj-tech-item"><i class="fa-brands fa-css3-alt" style="color:#2965f1"></i><span>CSS3</span></div>
+          <div class="pj-tech-item"><i class="fa-brands fa-js" style="color:#f7df1e"></i><span>JavaScript</span></div>
+          <div class="pj-tech-item"><i class="fa-brands fa-react" style="color:#61dafb"></i><span>React</span></div>
+          <div class="pj-tech-item"><i class="fa-brands fa-node-js" style="color:#8cc84b"></i><span>Node.js</span></div>
+          <div class="pj-tech-item"><i class="fa-brands fa-python" style="color:#3776ab"></i><span>Python</span></div>
+          <div class="pj-tech-item"><i class="fa-brands fa-docker" style="color:#0db7ed"></i><span>Docker</span></div>
+          <div class="pj-tech-item"><i class="fa-brands fa-aws" style="color:#ff9900"></i><span>AWS</span></div>
+          <div class="pj-tech-item"><i class="fa-brands fa-git-alt" style="color:#f05032"></i><span>Git</span></div>
+          <div class="pj-tech-item"><i class="fa-solid fa-database" style="color:#00d4aa"></i><span>PostgreSQL</span></div>
+          <div class="pj-tech-item"><i class="fa-solid fa-leaf" style="color:#4db33d"></i><span>MongoDB</span></div>
+          <div class="pj-tech-item"><i class="fa-solid fa-infinity" style="color:#00d4aa"></i><span>CI/CD</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         SECTION 7 — FINAL CTA
+    ═══════════════════════════════════════ -->
+    <section class="pj-cta-section" id="pj-hire" aria-labelledby="pj-hire-heading">
+      <div class="pj-cta-section__inner reveal">
+        <div class="pj-cta-section__orb pj-cta-section__orb--1" aria-hidden="true"></div>
+        <div class="pj-cta-section__orb pj-cta-section__orb--2" aria-hidden="true"></div>
+        <div class="pj-cta-section__content">
+          <p class="pj-eyebrow">Let's Build Together</p>
+          <h2 class="pj-cta-section__title" id="pj-hire-heading">
+            Liked what you saw?<br>Let's create something <em>new.</em>
+          </h2>
+          <p class="pj-cta-section__sub">
+            Whether it's a web app, an AI integration, or a security audit —
+            I'm open to exciting projects and collaborations.
+          </p>
+          <div class="pj-cta-section__actions">
+            <a href="contact.html" class="pj-cta-primary">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              Start a Project
+            </a>
+            <a href="about.html" class="pj-cta-ghost">
+              About Me <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER — loaded dynamically
+  ═══════════════════════════════════════ -->
+  <div id="footer-container"></div>
+
+  <!-- Project detail modal -->
+  <div class="pj-modal" id="pj-modal" role="dialog" aria-modal="true" aria-label="Project details" aria-hidden="true" tabindex="-1">
+    <div class="pj-modal__backdrop" id="modalBackdrop"></div>
+    <div class="pj-modal__box">
+      <button class="pj-modal__close" id="modalClose" aria-label="Close project details" type="button">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+      <div class="pj-modal__content" id="modalContent">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       SCRIPTS
+  ═══════════════════════════════════════ -->
+  <script src="js/components.js"></script>
+  <script src="js/headerfooter.js"></script>
+  <script src="js/projects.js"></script>
+
+</body>
+</html>

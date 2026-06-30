@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- ═══════════════════════════════════════
+       PRIMARY SEO TAGS
+  ═══════════════════════════════════════ -->
+  <title>About — Ombasa Isaac | Full-Stack Software Developer</title>
+  <meta name="description" content="Learn about Ombasa Isaac — Full-Stack Software Developer, Computer Science student, and tech enthusiast based in Nairobi, Kenya. My story, values, skills, and journey." />
+  <meta name="keywords" content="Ombasa Isaac, About, Full-Stack Developer, Software Developer, Computer Science, Nairobi, Kenya, Portfolio" />
+  <meta name="author" content="Ombasa Isaac" />
+  <link rel="canonical" href="https://ombasaisaac.dev/about.html" />
+  <meta name="robots" content="index, follow" />
+  
+  <!-- ═══════════════════════════════════════
+       OPEN GRAPH / SOCIAL MEDIA
+  ═══════════════════════════════════════ -->
+  <meta property="og:title" content="About — Ombasa Isaac | Full-Stack Software Developer" />
+  <meta property="og:description" content="Learn about Ombasa Isaac — Full-Stack Developer, Computer Science student, and tech enthusiast based in Nairobi, Kenya." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ombasaisaac.dev/about.html" />
+  <meta property="og:image" content="https://ombasaisaac.dev/assets/3.jpg" />
+  
+  <!-- ═══════════════════════════════════════
+       TWITTER CARDS
+  ═══════════════════════════════════════ -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="About — Ombasa Isaac | Full-Stack Software Developer" />
+  <meta name="twitter:description" content="Learn about Ombasa Isaac — Full-Stack Developer based in Nairobi, Kenya." />
+  <meta name="twitter:image" content="https://ombasaisaac.dev/assets/3.jpg" />
+  
+  <!-- ═══════════════════════════════════════
+       THEME COLOR
+  ═══════════════════════════════════════ -->
+  <meta name="theme-color" content="#00d4aa" />
+  
+  <!-- ═══════════════════════════════════════
+       FONTS & ICONS
+  ═══════════════════════════════════════ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Fraunces:ital,opsz,wght@1,9..144,300;1,9..144,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- ═══════════════════════════════════════
+       STYLES
+  ═══════════════════════════════════════ -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/about.css" />
+
+  <!-- ═══════════════════════════════════════
+       JSON-LD STRUCTURED DATA
+  ═══════════════════════════════════════ -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AboutPage",
+      "name": "About Ombasa Isaac",
+      "description": "Learn about Ombasa Isaac — Full-Stack Software Developer, Computer Science student, and tech enthusiast based in Nairobi, Kenya.",
+      "url": "https://ombasaisaac.dev/about.html",
+      "mainEntity": {
+        "@type": "Person",
+        "name": "Ombasa Isaac",
+        "jobTitle": "Full-Stack Software Developer",
+        "url": "https://ombasaisaac.dev",
+        "sameAs": [
+          "https://github.com/Isaac-Y67",
+          "https://www.linkedin.com/in/isaac-ombasa-41383b2b2/",
+          "https://x.com/stackisaac_code",
+          "https://www.instagram.com/icytechcodes/",
+          "https://dev.to/ombasaisaac",
+          "https://stackoverflow.com/users/32886284/isaac-ombasa"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Nairobi",
+          "addressCountry": "Kenya"
+        },
+        "email": "icywriters@gmail.com",
+        "telephone": "+254791995107",
+        "alumniOf": {
+          "@type": "EducationalOrganization",
+          "name": "Mount Kenya University"
+        },
+        "knowsAbout": [
+          "Full-Stack Development",
+          "React",
+          "Node.js",
+          "Python",
+          "AI",
+          "Cybersecurity",
+          "Cloud Computing"
+        ]
+      }
+    }
+  </script>
+
+</head>
+<body>
+
+  <!-- Skip link -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Scroll progress bar -->
+  <div id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════
+       HEADER — loaded dynamically
+  ═══════════════════════════════════════ -->
+  <div id="header-container"></div>
+
+  <!-- ═══════════════════════════════════════
+       MAIN CONTENT
+  ═══════════════════════════════════════ -->
+  <main id="main-content" tabindex="-1">
+
+    <!-- =================================
+          PAGE HERO
+    ================================= -->
+    <section class="ab-hero" id="ab-hero" aria-label="About introduction">
+      <div class="ab-hero__grid-bg" aria-hidden="true"></div>
+      <div class="ab-hero__orb ab-hero__orb--1" aria-hidden="true"></div>
+      <div class="ab-hero__orb ab-hero__orb--2" aria-hidden="true"></div>
+
+      <div class="ab-hero__inner">
+
+        <!-- LEFT: text -->
+        <div class="ab-hero__content">
+          <nav class="ab-breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+            <span aria-current="page">About</span>
+          </nav>
+
+          <p class="ab-eyebrow">
+            <span class="status-dot" aria-hidden="true"><span class="status-ping"></span></span>
+            The person behind the code
+          </p>
+
+          <h1 class="ab-hero__title">
+            Curious mind.<br>
+            <em>Clean code.</em><br>
+            Real impact.
+          </h1>
+
+          <p class="ab-hero__sub">
+            I'm Ombasa Isaac — a Full-Stack Software Developer and Computer Science student
+            from Nairobi, Kenya. I build digital experiences that are fast, accessible,
+            and genuinely useful. This is my story.
+          </p>
+
+          <div class="ab-hero__actions">
+            <a href="#" class="ab-cta-primary" download>
+              <i class="fa-solid fa-download" aria-hidden="true"></i>
+              Download CV
+            </a>
+            <a href="contact.html" class="ab-cta-ghost">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              Hire Me
+            </a>
+          </div>
+
+          <!-- Quick info pills -->
+          <div class="ab-hero__pills">
+            <span class="ab-pill"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>BSc Computer Science</span>
+            <span class="ab-pill"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Nairobi, Kenya</span>
+            <span class="ab-pill"><i class="fa-solid fa-globe" aria-hidden="true"></i>Available Remotely</span>
+            <span class="ab-pill ab-pill--accent"><i class="fa-solid fa-circle" aria-hidden="true"></i>Open to Work</span>
+          </div>
+        </div>
+
+        <!-- RIGHT: profile visual -->
+        <div class="ab-hero__visual" aria-hidden="true">
+          <div class="ab-img-wrap">
+            <div class="ab-img-ring ab-img-ring--outer"></div>
+            <div class="ab-img-ring ab-img-ring--inner"></div>
+            <img
+              src="./assets/3.jpg"
+              alt="Ombasa Isaac — Full-Stack Developer"
+              class="ab-img"
+              width="460" height="460"
+              loading="eager"
+              id="profileImg"
+              onerror="this.classList.add('img-error');"
+            />
+            <div class="ab-img-fallback" id="profileFallback">OI</div>
+          </div>
+
+          <!-- Floating info cards -->
+          <div class="ab-card ab-card--loc">
+            <i class="fa-solid fa-map-marker-alt"></i>
+            <div><strong>Nairobi, Kenya</strong><span>GMT+3 · EAT</span></div>
+          </div>
+          <div class="ab-card ab-card--edu">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div><strong>BSc Comp. Sci.</strong><span>In Progress · 3.8 GPA</span></div>
+          </div>
+          <div class="ab-card ab-card--status">
+            <span class="status-dot"><span class="status-ping"></span></span>
+            <span>Open to Work</span>
+          </div>
+
+          <!-- Social column -->
+          <div class="ab-hero-socials">
+            <a href="https://github.com/Isaac-Y67" class="ab-hero-social" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/isaac-ombasa-41383b2b2/" class="ab-hero-social" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://x.com/stackisaac_code" class="ab-hero-social" target="_blank" rel="noopener noreferrer" aria-label="Twitter/X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://dev.to/ombasaisaac" class="ab-hero-social" target="_blank" rel="noopener noreferrer" aria-label="Dev.to"><i class="fa-brands fa-dev"></i></a>
+            <a href="https://www.instagram.com/icytechcodes/?hl=en" class="ab-hero-social" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://stackoverflow.com/users/32886284/isaac-ombasa" class="ab-hero-social" target="_blank" rel="noopener noreferrer" aria-label="Stack Overflow"><i class="fa-brands fa-stack-overflow"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =================================
+          STATS BAR
+    ================================= -->
+    <div class="ab-stats-bar" aria-label="Key statistics">
+      <div class="ab-stats-bar__inner">
+        <div class="ab-stat-item">
+          <span class="ab-stat-item__n" data-count="3">0</span><span class="ab-stat-item__n">+</span>
+          <span class="ab-stat-item__l">Years Coding</span>
+        </div>
+        <div class="ab-stat-divider" aria-hidden="true"></div>
+        <div class="ab-stat-item">
+          <span class="ab-stat-item__n" data-count="20">0</span><span class="ab-stat-item__n">+</span>
+          <span class="ab-stat-item__l">Projects Shipped</span>
+        </div>
+        <div class="ab-stat-divider" aria-hidden="true"></div>
+        <div class="ab-stat-item">
+          <span class="ab-stat-item__n" data-count="10">0</span><span class="ab-stat-item__n">+</span>
+          <span class="ab-stat-item__l">Happy Clients</span>
+        </div>
+        <div class="ab-stat-divider" aria-hidden="true"></div>
+        <div class="ab-stat-item">
+          <span class="ab-stat-item__n" data-count="5">0</span><span class="ab-stat-item__n">+</span>
+          <span class="ab-stat-item__l">Certifications</span>
+        </div>
+        <div class="ab-stat-divider" aria-hidden="true"></div>
+        <div class="ab-stat-item">
+          <span class="ab-stat-item__n" data-count="15">0</span><span class="ab-stat-item__n">+</span>
+          <span class="ab-stat-item__l">Open Source PRs</span>
+        </div>
+        <div class="ab-stat-divider" aria-hidden="true"></div>
+        <div class="ab-stat-item">
+          <span class="ab-stat-item__n" data-count="4">0</span><span class="ab-stat-item__n">+</span>
+          <span class="ab-stat-item__l">Tech Domains</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- =================================
+          MY STORY
+    ================================= -->
+    <section class="ab-story" id="story" aria-labelledby="story-heading">
+      <div class="ab-inner">
+
+        <div class="ab-story__wrap">
+
+          <!-- Left sticky label -->
+          <aside class="ab-story__aside reveal">
+            <p class="ab-eyebrow">My Story</p>
+            <div class="ab-story__rule" aria-hidden="true"></div>
+            <div class="ab-story__meta">
+              <div class="ab-story__meta-item">
+                <i class="fa-solid fa-calendar" aria-hidden="true"></i>
+                <span>Born 2004</span>
+              </div>
+              <div class="ab-story__meta-item">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                <span>Nairobi, Kenya</span>
+              </div>
+              <div class="ab-story__meta-item">
+                <i class="fa-solid fa-code" aria-hidden="true"></i>
+                <span>Coding since 2018</span>
+              </div>
+              <div class="ab-story__meta-item">
+                <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                <span>Loves coffee ☕ & lo-fi 🎧</span>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Right story content -->
+          <div class="ab-story__body">
+            <h2 class="ab-section-title" id="story-heading">
+              From curiosity to <em>craft</em>
+            </h2>
+
+            <div class="ab-story__paragraphs">
+              <p class="ab-story__lead">
+                My journey into tech started not in a classroom but in front of a broken computer —
+                one I could fix myself at age 14. What began as frustration turned into fascination that never left me.
+              </p>
+              <p>
+                By 16, I was building my first website — terrible by any standard, but thrilling
+                to me. The moment I saw a webpage I'd built load in a browser for the first time
+                was the moment I knew exactly what I wanted to do with my life. I enrolled in
+                Computer Science at university and haven't looked back since.
+              </p>
+              <p>
+                Today I build full-stack applications that solve real problems — from AI-powered tools to secure web platforms. I care deeply about <strong>code quality</strong>,
+                <strong>user experience</strong>, and <strong>performance</strong>. I believe
+                technology should be accessible to everyone, and I try to reflect that belief
+                in everything I build.
+              </p>
+              <p>
+                Beyond code, you'll find me reading about emerging AI research, contributing to
+                open-source, mentoring junior developers, or hiking the landscapes around Nairobi.
+                I'm driven by the conviction that great software starts with a great understanding
+                of the people who use it.
+              </p>
+            </div>
+
+            <!-- Fun facts strip -->
+            <div class="ab-facts">
+              <div class="ab-fact"><span class="ab-fact__emoji">☕</span><span>Fuelled by coffee</span></div>
+              <div class="ab-fact"><span class="ab-fact__emoji">🌍</span><span>Remote-friendly</span></div>
+              <div class="ab-fact"><span class="ab-fact__emoji">🎧</span><span>Lo-fi while coding</span></div>
+              <div class="ab-fact"><span class="ab-fact__emoji">📖</span><span>Always learning</span></div>
+              <div class="ab-fact"><span class="ab-fact__emoji">🚀</span><span>20+ projects shipped</span></div>
+              <div class="ab-fact"><span class="ab-fact__emoji">🔐</span><span>Security-first mindset</span></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================
+          VALUES
+    ================================= -->
+    <section class="ab-values" id="values" aria-labelledby="values-heading">
+      <div class="ab-inner ab-inner--center">
+        <div class="ab-section-top reveal">
+          <p class="ab-eyebrow">What I Bring</p>
+          <h2 class="ab-section-title" id="values-heading">More than just <em>a developer</em></h2>
+          <p class="ab-section-sub">The principles that guide how I work, communicate, and deliver every single project.</p>
+        </div>
+
+        <div class="ab-values__grid">
+          <div class="ab-value-card reveal">
+            <div class="ab-value-card__num" aria-hidden="true">01</div>
+            <div class="ab-value-card__icon"><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i></div>
+            <h3 class="ab-value-card__title">User Empathy</h3>
+            <p class="ab-value-card__body">Every decision starts with: who uses this, and how does it affect their life? Good software is built for humans first, machines second.</p>
+          </div>
+          <div class="ab-value-card reveal">
+            <div class="ab-value-card__num" aria-hidden="true">02</div>
+            <div class="ab-value-card__icon"><i class="fa-solid fa-gem" aria-hidden="true"></i></div>
+            <h3 class="ab-value-card__title">Craftsmanship</h3>
+            <p class="ab-value-card__body">I write code as if someone else will maintain it tomorrow. Clean architecture, meaningful naming, and thorough documentation are non-negotiable.</p>
+          </div>
+          <div class="ab-value-card reveal">
+            <div class="ab-value-card__num" aria-hidden="true">03</div>
+            <div class="ab-value-card__icon"><i class="fa-solid fa-comments" aria-hidden="true"></i></div>
+            <h3 class="ab-value-card__title">Clear Communication</h3>
+            <p class="ab-value-card__body">No jargon, no surprises. I keep everyone informed at every stage — progress, blockers, and decisions — in plain language.</p>
+          </div>
+          <div class="ab-value-card reveal">
+            <div class="ab-value-card__num" aria-hidden="true">04</div>
+            <div class="ab-value-card__icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
+            <h3 class="ab-value-card__title">Continuous Growth</h3>
+            <p class="ab-value-card__body">Tech moves fast. I dedicate time every week to learning — new frameworks, security practices, and how others solve hard problems.</p>
+          </div>
+          <div class="ab-value-card reveal">
+            <div class="ab-value-card__num" aria-hidden="true">05</div>
+            <div class="ab-value-card__icon"><i class="fa-solid fa-bolt" aria-hidden="true"></i></div>
+            <h3 class="ab-value-card__title">Reliable Delivery</h3>
+            <p class="ab-value-card__body">Ideas are worthless without execution. I set realistic timelines, break work into milestones, and ship on time with quality intact.</p>
+          </div>
+          <div class="ab-value-card reveal">
+            <div class="ab-value-card__num" aria-hidden="true">06</div>
+            <div class="ab-value-card__icon"><i class="fa-solid fa-people-group" aria-hidden="true"></i></div>
+            <h3 class="ab-value-card__title">Community First</h3>
+            <p class="ab-value-card__body">I contribute to open source, mentor junior devs, and write about what I learn. The tech community gave me so much — giving back is the best I can do.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================
+          EDUCATION + CERTIFICATIONS
+    ================================= -->
+    <section class="ab-education" id="education" aria-labelledby="education-heading">
+      <div class="ab-inner">
+        <div class="ab-edu-grid">
+
+          <!-- Education column -->
+          <div class="ab-edu-col reveal">
+            <p class="ab-eyebrow"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>&nbsp;Education</p>
+            <h2 class="ab-section-title" id="education-heading">Academic <em>background</em></h2>
+
+            <div class="ab-timeline">
+              <div class="ab-tl-item ab-tl-item--active">
+                <div class="ab-tl-dot" aria-hidden="true"><span></span></div>
+                <div class="ab-tl-body">
+                  <div class="ab-tl-header">
+                    <h3 class="ab-tl-title">BSc Computer Science</h3>
+                    <span class="ab-tl-date">2022 - Present</span>
+                  </div>
+                  <p class="ab-tl-org"><i class="fa-solid fa-building-columns" aria-hidden="true"></i>Mount Kenya University, Kenya</p>
+                  <p class="ab-tl-desc">Majoring in Software Engineering with electives in Machine Learning, Cybersecurity, and Distributed Systems. Current GPA: <strong>3.8/4.0</strong>. Active in the university Coding Hub and AI Research Group.</p>
+                  <div class="ab-tl-tags"><span>Algorithms</span><span>Data Structures</span><span>OS</span><span>Networks</span><span>ML</span></div>
+                </div>
+              </div>
+              <div class="ab-tl-item">
+                <div class="ab-tl-dot" aria-hidden="true"><span></span></div>
+                <div class="ab-tl-body">
+                  <div class="ab-tl-header">
+                    <h3 class="ab-tl-title">Kenya Certificate of Secondary Education</h3>
+                    <span class="ab-tl-date">2019 - 2022</span>
+                  </div>
+                  <p class="ab-tl-org"><i class="fa-solid fa-school" aria-hidden="true"></i>Kisii High School, Kisii</p>
+                  <p class="ab-tl-desc">Grade A. Mathematics, Physics, Chemistry, Computer Studies. Served as School Head Prefect. Founded the school's first coding club with 40+ members.</p>
+                  <div class="ab-tl-tags"><span>Mathematics</span><span>Physics</span><span>Computer Science</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certifications column -->
+          <div class="ab-certs-col reveal">
+            <p class="ab-eyebrow"><i class="fa-solid fa-certificate" aria-hidden="true"></i>&nbsp;Certifications</p>
+            <h2 class="ab-section-title">Professional <em>credentials</em></h2>
+
+            <div class="ab-certs">
+              <div class="ab-cert">
+                <div class="ab-cert__icon" style="background:rgba(61,130,247,.1); border-color:rgba(61,130,247,.3);">
+                  <i class="fa-brands fa-meta" aria-hidden="true" style="color:#3d82f7;"></i>
+                </div>
+                <div class="ab-cert__body">
+                  <h3 class="ab-cert__title">Meta Front-End Developer Professional</h3>
+                  <p class="ab-cert__org">Coursera · Meta</p>
+                  <div class="ab-cert__footer">
+                    <span class="ab-cert__date">2024</span>
+                    <a href="#" class="ab-cert__link" target="_blank" rel="noopener noreferrer">Verify <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ab-cert">
+                <div class="ab-cert__icon" style="background:rgba(255,153,0,.1); border-color:rgba(255,153,0,.3);">
+                  <i class="fa-brands fa-aws" aria-hidden="true" style="color:#ff9900;"></i>
+                </div>
+                <div class="ab-cert__body">
+                  <h3 class="ab-cert__title">AWS Certified Practitioner</h3>
+                  <p class="ab-cert__org">Amazon Web Services</p>
+                  <div class="ab-cert__footer">
+                    <span class="ab-cert__date">2024</span>
+                    <a href="#" class="ab-cert__link" target="_blank" rel="noopener noreferrer">Verify <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ab-cert">
+                <div class="ab-cert__icon" style="background:rgba(55,118,171,.1); border-color:rgba(55,118,171,.3);">
+                  <i class="fa-brands fa-python" aria-hidden="true" style="color:#3776ab;"></i>
+                </div>
+                <div class="ab-cert__body">
+                  <h3 class="ab-cert__title">Python for Everybody Specialization</h3>
+                  <p class="ab-cert__org">Coursera · University of Michigan</p>
+                  <div class="ab-cert__footer">
+                    <span class="ab-cert__date">2023</span>
+                    <a href="#" class="ab-cert__link" target="_blank" rel="noopener noreferrer">Verify <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ab-cert">
+                <div class="ab-cert__icon" style="background:rgba(0,212,170,.1); border-color:rgba(0,212,170,.3);">
+                  <i class="fa-solid fa-shield-halved" aria-hidden="true" style="color:#00d4aa;"></i>
+                </div>
+                <div class="ab-cert__body">
+                  <h3 class="ab-cert__title">Introduction to Cybersecurity</h3>
+                  <p class="ab-cert__org">Cisco Networking Academy</p>
+                  <div class="ab-cert__footer">
+                    <span class="ab-cert__date">2023</span>
+                    <a href="#" class="ab-cert__link" target="_blank" rel="noopener noreferrer">Verify <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ab-cert">
+                <div class="ab-cert__icon" style="background:rgba(247,223,30,.1); border-color:rgba(247,223,30,.3);">
+                  <i class="fa-brands fa-js" aria-hidden="true" style="color:#f7df1e;"></i>
+                </div>
+                <div class="ab-cert__body">
+                  <h3 class="ab-cert__title">JavaScript Algorithms &amp; Data Structures</h3>
+                  <p class="ab-cert__org">freeCodeCamp</p>
+                  <div class="ab-cert__footer">
+                    <span class="ab-cert__date">2023</span>
+                    <a href="#" class="ab-cert__link" target="_blank" rel="noopener noreferrer">Verify <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================
+          WORK EXPERIENCE
+    ================================= -->
+    <section class="ab-experience" id="experience" aria-labelledby="experience-heading">
+      <div class="ab-inner ab-inner--center">
+        <div class="ab-section-top reveal">
+          <p class="ab-eyebrow"><i class="fa-solid fa-briefcase" aria-hidden="true"></i>&nbsp;Experience</p>
+          <h2 class="ab-section-title" id="experience-heading">Where I've <em>worked</em></h2>
+          <p class="ab-section-sub">Roles, freelance projects, and contributions that shaped how I think and build.</p>
+        </div>
+
+        <div class="ab-exp-timeline">
+
+          <div class="ab-exp-item reveal">
+            <div class="ab-exp-item__track"><div class="ab-exp-item__dot"></div><div class="ab-exp-item__line"></div></div>
+            <div class="ab-exp-item__card">
+              <div class="ab-exp-item__header">
+                <div>
+                  <h3 class="ab-exp-item__role">Freelance Full-Stack Developer</h3>
+                  <p class="ab-exp-item__company"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Self-Employed · Remote</p>
+                </div>
+                <div class="ab-exp-item__right">
+                  <span class="ab-exp-item__date">Jan 2023 - Present</span>
+                  <span class="ab-exp-badge ab-exp-badge--active">Current</span>
+                </div>
+              </div>
+              <ul class="ab-exp-item__list">
+                <li>Designed and developed 10+ web applications for clients across Kenya, Uganda, and the UK.</li>
+                <li>Built a multi-tenant SaaS platform with React, Node.js, and PostgreSQL supporting 500+ users at launch.</li>
+                <li>Integrated OpenAI and Google Cloud APIs, reducing manual processing time by 60%.</li>
+                <li>Implemented CI/CD pipelines using GitHub Actions and deployed to AWS EC2 and Vercel.</li>
+                <li>Maintained 5-star client satisfaction rating across all engagements.</li>
+              </ul>
+              <div class="ab-exp-item__tags"><span>React</span><span>Node.js</span><span>PostgreSQL</span><span>AWS</span><span>Docker</span><span>OpenAI API</span></div>
+            </div>
+          </div>
+
+          <div class="ab-exp-item reveal">
+            <div class="ab-exp-item__track"><div class="ab-exp-item__dot"></div><div class="ab-exp-item__line"></div></div>
+            <div class="ab-exp-item__card">
+              <div class="ab-exp-item__header">
+                <div>
+                  <h3 class="ab-exp-item__role">Software Development Intern</h3>
+                  <p class="ab-exp-item__company"><i class="fa-solid fa-building" aria-hidden="true"></i> TechBridge Africa · Nairobi, Kenya</p>
+                </div>
+                <div class="ab-exp-item__right">
+                  <span class="ab-exp-item__date">Jun - Dec 2023</span>
+                  <span class="ab-exp-badge">Internship</span>
+                </div>
+              </div>
+              <ul class="ab-exp-item__list">
+                <li>Contributed to a fintech dashboard used by 2,000+ SMEs across East Africa.</li>
+                <li>Refactored legacy jQuery codebase to React, improving load time by 45%.</li>
+                <li>Built a real-time notification system using WebSockets and Redis.</li>
+                <li>Achieved 80% code coverage writing Jest unit and integration tests.</li>
+              </ul>
+              <div class="ab-exp-item__tags"><span>React</span><span>Redis</span><span>WebSockets</span><span>Jest</span><span>Git</span></div>
+            </div>
+          </div>
+
+          <div class="ab-exp-item reveal">
+            <div class="ab-exp-item__track"><div class="ab-exp-item__dot"></div><div class="ab-exp-item__line"></div></div>
+            <div class="ab-exp-item__card">
+              <div class="ab-exp-item__header">
+                <div>
+                  <h3 class="ab-exp-item__role">Open Source Contributor</h3>
+                  <p class="ab-exp-item__company"><i class="fa-solid fa-github" aria-hidden="true"></i> GitHub · Various Projects</p>
+                </div>
+                <div class="ab-exp-item__right">
+                  <span class="ab-exp-item__date">2022 - Present</span>
+                  <span class="ab-exp-badge">Volunteer</span>
+                </div>
+              </div>
+              <ul class="ab-exp-item__list">
+                <li>Submitted 15+ pull requests to Python and JavaScript open-source libraries.</li>
+                <li>Maintained a 200+ star GitHub repository for developer utility scripts.</li>
+                <li>Identified and resolved security vulnerabilities in two popular npm packages.</li>
+              </ul>
+              <div class="ab-exp-item__tags"><span>Python</span><span>JavaScript</span><span>GitHub</span><span>Open Source</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================
+          SKILLS (Tabbed)
+    ================================= -->
+    <section class="ab-skills" id="skills" aria-labelledby="skills-heading">
+      <div class="ab-inner">
+
+        <div class="ab-skills__header reveal">
+          <div>
+            <p class="ab-eyebrow">Skills</p>
+            <h2 class="ab-section-title" id="skills-heading">What I <em>know</em></h2>
+          </div>
+          <a href="skills.html" class="ab-cta-ghost">Full Skills Page <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+
+        <!-- Tab bar -->
+        <div class="ab-tabs" role="tablist" aria-label="Skills categories">
+          <button class="ab-tab ab-tab--active" role="tab" aria-selected="true" id="tab-fe" aria-controls="panel-fe" type="button">Frontend</button>
+          <button class="ab-tab" role="tab" aria-selected="false" id="tab-be" aria-controls="panel-be" type="button">Backend</button>
+          <button class="ab-tab" role="tab" aria-selected="false" id="tab-tools" aria-controls="panel-tools" type="button">Tools &amp; Cloud</button>
+          <button class="ab-tab" role="tab" aria-selected="false" id="tab-soft" aria-controls="panel-soft" type="button">Soft Skills</button>
+        </div>
+
+        <!-- Panels -->
+        <div class="ab-tab-panels">
+
+          <!-- Frontend Panel -->
+          <div class="ab-panel ab-panel--active" id="panel-fe" role="tabpanel" aria-labelledby="tab-fe">
+            <div class="ab-skill-grid">
+              <div class="ab-skill-row">
+                <div class="ab-skill-row__icon"><i class="fa-brands fa-html5" style="color:#e44d26;" aria-hidden="true"></i></div>
+                <span class="ab-skill-row__name">HTML5</span>
+                <div class="ab-skill-row__bar">
+                  <div class="ab-skill-row__fill" data-width="95" style="width:0%;"></div>
+                </div>
+                <span class="ab-skill-row__pct">95%</span>
+              </div>
+              <div class="ab-skill-row">
+                <div class="ab-skill-row__icon"><i class="fa-brands fa-css3-alt" style="color:#2965f1;" aria-hidden="true"></i></div>
+                <span class="ab-skill-row__name">CSS3 / Sass</span>
+                <div class="ab-skill-row__bar">
+                  <div class="ab-skill-row__fill" data-width="90" style="width:0%;"></div>
+                </div>
+                <span class="ab-skill-row__pct">90%</span>
+              </div>
+              <div class="ab-skill-row">
+                <div class="ab-skill-row__icon"><i class="fa-brands fa-js" style="color:#f7df1e;" aria-hidden="true"></i></div>
+                <span class="ab-skill-row__name">JavaScript / TS</span>
+                <div class="ab-skill-row__bar">
+                  <div class="ab-skill-row__fill" data-width="92" style="width:0%;"></div>
+                </div>
+                <span class="ab-skill-row__pct">92%</span>
+              </div>
+              <div class="ab-skill-row">
+                <div class="ab-skill-row__icon"><i class="fa-brands fa-react" style="color:#61dafb;" aria-hidden="true"></i></div>
+                <span class="ab-skill-row__name">React / Next.js</span>
+                <div class="ab-skill-row__bar">
+                  <div class="ab-skill-row__fill" data-width="88" style="width:0%;"></div>
+                </div>
+                <span class="ab-skill-row__pct">88%</span>
+              </div>
+              <div class="ab-skill-row">
+                <div class="ab-skill-row__icon"><i class="fa-solid fa-wind" style="color:#38bdf8;" aria-hidden="true"></i></div>
+                <span class="ab-skill-row__name">Tailwind CSS</span>
+                <div class="ab-skill-row__bar">
+                  <div class="ab-skill-row__fill" data-width="85" style="width:0%;"></div>
+                </div>
+                <span class="ab-skill-row__pct">85%</span>
+              </div>
+              <div class="ab-skill-row">
+                <div class="ab-skill-row__icon"><i class="fa-solid fa-mobile-screen" style="color:#8a9ab5;" aria-hidden="true"></i></div>
+                <span class="ab-skill-row__name">Responsive Design</span>
+                <div class="ab-skill-row__bar">
+                  <div class="ab-skill-row__fill" data-width="93" style="width:0%;"></div>
+                </div>
+                <span class="ab-skill-row__pct">93%</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Backend Panel -->
+          <div class="ab-panel" id="panel-be" role="tabpanel" aria-labelledby="tab-be">
+            <div class="ab-skill-grid">
+              <div class="ab-skill-row">
+                <div class="ab-skill-row__icon"><i class="fa-brands fa-node-js" style="color:#8cc84b;" aria-hidden="true"></i></div>
+                <span class="ab-skill-row__name">Node.js / Express</span>
+                <div class="ab-skill-row__bar">
+                  <div class="ab-skill-row__fill" data-width="85" style="width:0%;"></div>
+                </div>
+                <span class="ab-skill-row__pct">85%</span>
+              </div>
+              <div class="ab-skill-row">
+                <div class="ab-skill-row__icon"><i class="fa-brands fa-python" style="color:#3776ab;" aria-hidden="true"></i></div>
+                <span class="ab-skill-row__name">Python / Django</span>
+                <div class="ab-skill-row__bar">
+                  <div class="ab-skill-row__fill" data-width="82" style="width:0%;"></div>
+                </div>
+                <span class="ab-skill-row__pct">82%</span>
+              </div>
+              <div class="ab-skill-row">
+                <div class="ab-skill-row__icon"><i class="fa-solid fa-database" style="color:#00d4aa;" aria-hidden="true"></i></div>
+                <span class="ab-skill-row__name">PostgreSQL</span>
+                <div class="ab-skill-row__bar">
+                  <div class="ab-skill-row__fill" data-width="80" style="width:0%;"></div>
+                </div>
+                <span class="ab-skill-row__pct">80%</span>
+              </div>
+              <div class="ab-skill-row">
+                <div class="ab-skill-row__icon"><i class="fa-solid fa-leaf" style="color:#4db33d;" aria-hidden="true"></i></div>
+                <span class="ab-skill-row__name">MongoDB</span>
+                <div class="ab-skill-row__bar">
+                  <div class="ab-skill-row__fill" data-width="78" style="width:0%;"></div>
+                </div>
+                <span class="ab-skill-row__pct">78%</span>
+              </div>
+              <div class="ab-skill-row">
+                <div class="ab-skill-row__icon"><i class="fa-solid fa-server" style="color:#c9a84c;" aria-hidden="true"></i></div>
+                <span class="ab-skill-row__name">REST APIs</span>
+                <div class="ab-skill-row__bar">
+                  <div class="ab-skill-row__fill" data-width="90" style="width:0%;"></div>
+                </div>
+                <span class="ab-skill-row__pct">90%</span>
+              </div>
+              <div class="ab-skill-row">
+                <div class="ab-skill-row__icon"><i class="fa-solid fa-diagram-project" style="color:#e535ab;" aria-hidden="true"></i></div>
+                <span class="ab-skill-row__name">GraphQL</span>
+                <div class="ab-skill-row__bar">
+                  <div class="ab-skill-row__fill" data-width="70" style="width:0%;"></div>
+                </div>
+                <span class="ab-skill-row__pct">70%</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools & Cloud Panel -->
+          <div class="ab-panel" id="panel-tools" role="tabpanel" aria-labelledby="tab-tools">
+            <div class="ab-skill-grid">
+              <div class="ab-skill-row">
+                <div class="ab-skill-row__icon"><i class="fa-brands fa-git-alt" style="color:#f05032;" aria-hidden="true"></i></div>
+                <span class="ab-skill-row__name">Git / GitHub</span>
+                <div class="ab-skill-row__bar">
+                  <div class="ab-skill-row__fill" data-width="92" style="width:0%;"></div>
+                </div>
+                <span class="ab-skill-row__pct">92%</span>
+              </div>
+              <div class="ab-skill-row">
+                <div class="ab-skill-row__icon"><i class="fa-brands fa-docker" style="color:#0db7ed;" aria-hidden="true"></i></div>
+                <span class="ab-skill-row__name">Docker</span>
+                <div class="ab-skill-row__bar">
+                  <div class="ab-skill-row__fill" data-width="78" style="width:0%;"></div>
+                </div>
+                <span class="ab-skill-row__pct">78%</span>
+              </div>
+              <div class="ab-skill-row">
+                <div class="ab-skill-row__icon"><i class="fa-brands fa-aws" style="color:#ff9900;" aria-hidden="true"></i></div>
+                <span class="ab-skill-row__name">AWS</span>
+                <div class="ab-skill-row__bar">
+                  <div class="ab-skill-row__fill" data-width="72" style="width:0%;"></div>
+                </div>
+                <span class="ab-skill-row__pct">72%</span>
+              </div>
+              <div class="ab-skill-row">
+                <div class="ab-skill-row__icon"><i class="fa-solid fa-infinity" style="color:#00d4aa;" aria-hidden="true"></i></div>
+                <span class="ab-skill-row__name">CI/CD Pipelines</span>
+                <div class="ab-skill-row__bar">
+                  <div class="ab-skill-row__fill" data-width="75" style="width:0%;"></div>
+                </div>
+                <span class="ab-skill-row__pct">75%</span>
+              </div>
+              <div class="ab-skill-row">
+                <div class="ab-skill-row__icon"><i class="fa-solid fa-linux" style="color:#eef0f4;" aria-hidden="true"></i></div>
+                <span class="ab-skill-row__name">Linux / Bash</span>
+                <div class="ab-skill-row__bar">
+                  <div class="ab-skill-row__fill" data-width="80" style="width:0%;"></div>
+                </div>
+                <span class="ab-skill-row__pct">80%</span>
+              </div>
+              <div class="ab-skill-row">
+                <div class="ab-skill-row__icon"><i class="fa-solid fa-pen-ruler" style="color:#a259ff;" aria-hidden="true"></i></div>
+                <span class="ab-skill-row__name">Figma</span>
+                <div class="ab-skill-row__bar">
+                  <div class="ab-skill-row__fill" data-width="68" style="width:0%;"></div>
+                </div>
+                <span class="ab-skill-row__pct">68%</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Soft Skills Panel -->
+          <div class="ab-panel" id="panel-soft" role="tabpanel" aria-labelledby="tab-soft">
+            <div class="ab-soft-grid">
+              <div class="ab-soft-card">
+                <i class="fa-solid fa-comments" aria-hidden="true"></i>
+                <span>Clear Communication</span>
+              </div>
+              <div class="ab-soft-card">
+                <i class="fa-solid fa-people-arrows" aria-hidden="true"></i>
+                <span>Team Collaboration</span>
+              </div>
+              <div class="ab-soft-card">
+                <i class="fa-solid fa-brain" aria-hidden="true"></i>
+                <span>Problem Solving</span>
+              </div>
+              <div class="ab-soft-card">
+                <i class="fa-solid fa-clock" aria-hidden="true"></i>
+                <span>Time Management</span>
+              </div>
+              <div class="ab-soft-card">
+                <i class="fa-solid fa-lightbulb" aria-hidden="true"></i>
+                <span>Creative Thinking</span>
+              </div>
+              <div class="ab-soft-card">
+                <i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i>
+                <span>Adaptability</span>
+              </div>
+              <div class="ab-soft-card">
+                <i class="fa-solid fa-user-tie" aria-hidden="true"></i>
+                <span>Client Management</span>
+              </div>
+              <div class="ab-soft-card">
+                <i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i>
+                <span>Attention to Detail</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================
+          INTERESTS
+    ================================= -->
+    <section class="ab-interests" id="interests" aria-labelledby="interests-heading">
+      <div class="ab-inner ab-inner--center">
+        <div class="ab-section-top reveal">
+          <p class="ab-eyebrow">Beyond the Screen</p>
+          <h2 class="ab-section-title" id="interests-heading">What I <em>care about</em></h2>
+          <p class="ab-section-sub">A developer is more than their stack. Here's what fuels me outside of code.</p>
+        </div>
+        <div class="ab-interests__grid">
+          <div class="ab-interest-card reveal">
+            <div class="ab-interest-card__icon">🤖</div>
+            <h3 class="ab-interest-card__title">Artificial Intelligence</h3>
+            <p class="ab-interest-card__body">I follow AI research closely — from LLMs to computer vision. I believe AI will redefine every industry and I want to help build that future responsibly.</p>
+          </div>
+          <div class="ab-interest-card reveal">
+            <div class="ab-interest-card__icon">🔐</div>
+            <h3 class="ab-interest-card__title">Cybersecurity</h3>
+            <p class="ab-interest-card__body">Security is never an afterthought. I enjoy CTF challenges, studying threat vectors, and building systems that are safe by design from the ground up.</p>
+          </div>
+          <div class="ab-interest-card reveal">
+            <div class="ab-interest-card__icon">🌍</div>
+            <h3 class="ab-interest-card__title">Tech for Africa</h3>
+            <p class="ab-interest-card__body">Passionate about how technology can accelerate development across Africa — improving healthcare, education, and financial inclusion through smart software.</p>
+          </div>
+          <div class="ab-interest-card reveal">
+            <div class="ab-interest-card__icon">📚</div>
+            <h3 class="ab-interest-card__title">Technical Writing</h3>
+            <p class="ab-interest-card__body">I write tutorials, deep-dives, and opinion pieces about software development. Teaching forces me to truly understand what I know.</p>
+          </div>
+          <div class="ab-interest-card reveal">
+            <div class="ab-interest-card__icon">🏃</div>
+            <h3 class="ab-interest-card__title">Running &amp; Hiking</h3>
+            <p class="ab-interest-card__body">Some of my best ideas come on long runs around Nairobi. Movement clears my head and brings fresh perspective to complex problems.</p>
+          </div>
+          <div class="ab-interest-card reveal">
+            <div class="ab-interest-card__icon">🎸</div>
+            <h3 class="ab-interest-card__title">Music &amp; Creation</h3>
+            <p class="ab-interest-card__body">I play guitar and produce lo-fi beats as a creative outlet. Music and code share more than you'd think — structure, rhythm, and soul.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================
+          TESTIMONIALS
+    ================================= -->
+    <section class="ab-testi" id="testimonials" aria-labelledby="testi-heading">
+      <div class="ab-inner ab-inner--center">
+        <div class="ab-section-top reveal">
+          <p class="ab-eyebrow">Kind Words</p>
+          <h2 class="ab-section-title" id="testi-heading">What <em>clients</em> say</h2>
+        </div>
+        <div class="ab-testi__wrap reveal" role="region" aria-label="Testimonials">
+          <div class="ab-testi__track" id="testiTrack">
+
+            <blockquote class="ab-testi-card">
+              <div class="ab-testi-stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+              </div>
+              <p class="ab-testi-text">"Ombasa delivered our e-commerce platform on time and well under budget. The attention to detail in the UI and performance optimisation was outstanding. The team was genuinely impressed. Highly recommended."</p>
+              <footer class="ab-testi-author">
+                <div class="ab-testi-avatar" aria-hidden="true">SM</div>
+                <div><strong>Sarah M.</strong><span>CEO, NairobiShop</span></div>
+              </footer>
+            </blockquote>
+
+            <blockquote class="ab-testi-card">
+              <div class="ab-testi-stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+              </div>
+              <p class="ab-testi-text">"The AI integration Isaac built for our support system reduced our ticket volume by 40%. His Python skills, systematic thinking, and clear communication made the entire process seamless."</p>
+              <footer class="ab-testi-author">
+                <div class="ab-testi-avatar" aria-hidden="true">JK</div>
+                <div><strong>James K.</strong><span>CTO, TechStartup KE</span></div>
+              </footer>
+            </blockquote>
+
+            <blockquote class="ab-testi-card">
+              <div class="ab-testi-stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+              </div>
+              <p class="ab-testi-text">"Working with Ombasa was seamless from start to finish. He understood exactly what we needed, communicated clearly at every stage, and the final product genuinely exceeded our expectations."</p>
+              <footer class="ab-testi-author">
+                <div class="ab-testi-avatar" aria-hidden="true">AO</div>
+                <div><strong>Amina O.</strong><span>Founder, DesignStudio</span></div>
+              </footer>
+            </blockquote>
+
+          </div>
+          <div class="ab-testi__controls">
+            <button class="ab-testi__btn" id="testiPrev" aria-label="Previous testimonial" type="button">
+              <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+            </button>
+            <div class="ab-testi__dots" id="testiDots" role="tablist" aria-label="Testimonial indicators"></div>
+            <button class="ab-testi__btn" id="testiNext" aria-label="Next testimonial" type="button">
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================
+          FINAL CTA
+    ================================= -->
+    <section class="ab-final-cta" id="ab-hire" aria-labelledby="ab-hire-heading">
+      <div class="ab-final-cta__inner reveal">
+        <div class="ab-final-cta__orb ab-final-cta__orb--1" aria-hidden="true"></div>
+        <div class="ab-final-cta__orb ab-final-cta__orb--2" aria-hidden="true"></div>
+
+        <div class="ab-final-cta__content">
+          <p class="ab-eyebrow">Let's Work Together</p>
+          <h2 class="ab-final-cta__title" id="ab-hire-heading">
+            You've read my story.<br>Now let's write <em>yours.</em>
+          </h2>
+          <p class="ab-final-cta__sub">Whether you have a project, an idea, or just want to connect — I'd love to hear from you.</p>
+          <div class="ab-final-cta__actions">
+            <a href="contact.html" class="ab-cta-primary">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Get in Touch
+            </a>
+            <a href="projects.html" class="ab-cta-ghost">
+              See My Work <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER — loaded dynamically
+  ═══════════════════════════════════════ -->
+  <div id="footer-container"></div>
+
+  <!-- ═══════════════════════════════════════
+       SCRIPTS
+  ═══════════════════════════════════════ -->
+  <script src="js/components.js"></script>
+  <script src="js/headerfooter.js"></script>
+  <script src="js/about.js"></script>
+
+</body>
+</html>

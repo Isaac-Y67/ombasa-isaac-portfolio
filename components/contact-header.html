@@ -1,0 +1,95 @@
+<!-- ============================================================
+     UNIQUE CONTACT HEADER — Used ONLY on contact page
+     Minimal, clean, no navigation
+     ============================================================ -->
+<header class="header contact-header" id="site-header" role="banner">
+  <div class="header__inner">
+
+    <!-- Logo -->
+    <a href="index.html" class="header__logo" aria-label="Ombasa Isaac — Home">
+      <div class="logo__mark" aria-hidden="true">
+        <span class="logo__monogram">OI</span>
+      </div>
+      <div class="logo__text">
+        <span class="logo__name">Ombasa Isaac</span>
+        <span class="logo__sub">Contact</span>
+      </div>
+    </a>
+
+    <!-- Right controls - only theme toggle and home link -->
+    <div class="header__actions">
+      <button class="btn-icon" id="themeToggle" aria-label="Switch to light mode" type="button">
+        <i class="fa-solid fa-sun" id="themeIcon" aria-hidden="true"></i>
+      </button>
+      <a href="index.html" class="btn-hire" aria-label="Back to Home">
+        <span>Home</span>
+        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+      </a>
+      <button class="hamburger" id="hamburgerBtn"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobileNav"
+        type="button">
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<!-- Overlay -->
+<div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+<!-- Mobile Drawer - same as main header -->
+<div class="mobile-nav" id="mobileNav"
+  role="dialog" aria-modal="true"
+  aria-label="Navigation menu"
+  aria-hidden="true">
+
+  <div class="mobile-nav__top">
+    <div class="mobile-nav__brand">
+      <div class="logo__mark logo__mark--sm" aria-hidden="true">
+        <span class="logo__monogram">OI</span>
+      </div>
+      <span class="logo__name">Ombasa Isaac</span>
+    </div>
+    <button class="btn-icon btn-icon--close" id="mobileNavClose" aria-label="Close navigation" type="button">
+      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+    </button>
+  </div>
+
+  <div class="mobile-nav__status">
+    <span class="status-dot" aria-hidden="true"><span class="status-ping"></span></span>
+    <span>Available for freelance work</span>
+  </div>
+
+  <nav aria-label="Mobile navigation">
+    <ul class="mobile-nav__list" role="list">
+      <li><a href="index.html" class="mobile-nav__link" data-page="index"><span class="mobile-nav__num">01</span><span class="mobile-nav__label">Home</span><i class="fa-solid fa-arrow-right mobile-nav__arrow" aria-hidden="true"></i></a></li>
+      <li><a href="about.html" class="mobile-nav__link" data-page="about"><span class="mobile-nav__num">02</span><span class="mobile-nav__label">About</span><i class="fa-solid fa-arrow-right mobile-nav__arrow" aria-hidden="true"></i></a></li>
+      <li><a href="projects.html" class="mobile-nav__link" data-page="projects"><span class="mobile-nav__num">03</span><span class="mobile-nav__label">Projects</span><i class="fa-solid fa-arrow-right mobile-nav__arrow" aria-hidden="true"></i></a></li>
+      <li><a href="skills.html" class="mobile-nav__link" data-page="skills"><span class="mobile-nav__num">04</span><span class="mobile-nav__label">Skills</span><i class="fa-solid fa-arrow-right mobile-nav__arrow" aria-hidden="true"></i></a></li>
+      <li><a href="blog.html" class="mobile-nav__link" data-page="blog"><span class="mobile-nav__num">05</span><span class="mobile-nav__label">Blog</span><i class="fa-solid fa-arrow-right mobile-nav__arrow" aria-hidden="true"></i></a></li>
+      <li><a href="contact.html" class="mobile-nav__link" data-page="contact"><span class="mobile-nav__num">06</span><span class="mobile-nav__label">Contact</span><i class="fa-solid fa-arrow-right mobile-nav__arrow" aria-hidden="true"></i></a></li>
+    </ul>
+  </nav>
+
+  <div class="mobile-nav__socials">
+    <a href="https://github.com/Isaac-Y67" class="mobile-nav__social" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+    <a href="https://www.linkedin.com/in/isaac-ombasa-41383b2b2/" class="mobile-nav__social" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+    <a href="https://x.com/stackisaac_code" class="mobile-nav__social" target="_blank" rel="noopener noreferrer" aria-label="Twitter/X"><i class="fa-brands fa-x-twitter"></i></a>
+    <a href="https://www.instagram.com/icytechcodes/?hl=en" class="mobile-nav__social" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    <a href="https://dev.to/ombasaisaac" class="mobile-nav__social" target="_blank" rel="noopener noreferrer" aria-label="Dev.to"><i class="fa-brands fa-dev"></i></a>
+    <a href="https://stackoverflow.com/users/32886284/isaac-ombasa" class="mobile-nav__social" target="_blank" rel="noopener noreferrer" aria-label="Stack Overflow"><i class="fa-brands fa-stack-overflow"></i></a>
+    <a href="mailto:icywriters@gmail.com" class="mobile-nav__social" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    <a href="https://wa.me/254791995107?text=Hello%20Ombasa%2C%20I%20visited%20your%20portfolio%20and%20I'm%20interested%20in%20working%20with%20you.%20I'd%20love%20to%20discuss%20a%20potential%20project.%20Please%20let%20me%20know%20when%20you're%20available.%20Thanks!" class="mobile-nav__social" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  </div>
+
+  <a href="contact.html" class="mobile-nav__cta">
+    <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+    <span>Start a Project</span>
+    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+  </a>
+</div>

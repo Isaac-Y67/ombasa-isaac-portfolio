@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- ═══════════════════════════════════════
+       PRIMARY SEO TAGS
+  ═══════════════════════════════════════ -->
+  <title>Blog — Ombasa Isaac | Full-Stack Developer Insights</title>
+  <meta name="description" content="Read articles, tutorials, and insights by Ombasa Isaac — Full-Stack Software Developer. Topics include Web Development, AI, Cybersecurity, and DevOps." />
+  <meta name="keywords" content="Ombasa Isaac, Blog, Full-Stack Developer, Web Development, AI, Cybersecurity, DevOps, Tutorials" />
+  <meta name="author" content="Ombasa Isaac" />
+  <link rel="canonical" href="https://ombasaisaac.dev/blog.html" />
+  <meta name="robots" content="index, follow" />
+  
+  <!-- ═══════════════════════════════════════
+       OPEN GRAPH / SOCIAL MEDIA
+  ═══════════════════════════════════════ -->
+  <meta property="og:title" content="Blog — Ombasa Isaac | Full-Stack Developer Insights" />
+  <meta property="og:description" content="Read articles, tutorials, and insights by Ombasa Isaac — Full-Stack Software Developer." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ombasaisaac.dev/blog.html" />
+  <meta property="og:image" content="https://ombasaisaac.dev/assets/3.jpg" />
+  
+  <!-- ═══════════════════════════════════════
+       TWITTER CARDS
+  ═══════════════════════════════════════ -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Blog — Ombasa Isaac | Full-Stack Developer Insights" />
+  <meta name="twitter:description" content="Read articles, tutorials, and insights by Ombasa Isaac." />
+  <meta name="twitter:image" content="https://ombasaisaac.dev/assets/3.jpg" />
+  
+  <!-- ═══════════════════════════════════════
+       THEME COLOR
+  ═══════════════════════════════════════ -->
+  <meta name="theme-color" content="#00d4aa" />
+  
+  <!-- ═══════════════════════════════════════
+       FONTS & ICONS
+  ═══════════════════════════════════════ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Fraunces:ital,opsz,wght@1,9..144,300;1,9..144,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- ═══════════════════════════════════════
+       STYLES
+  ═══════════════════════════════════════ -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/blog.css" />
+
+  <!-- ═══════════════════════════════════════
+       JSON-LD STRUCTURED DATA
+  ═══════════════════════════════════════ -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Blog",
+      "name": "Ombasa Isaac — Blog",
+      "description": "Articles, tutorials, and insights on software development, AI, cybersecurity, and DevOps.",
+      "url": "https://ombasaisaac.dev/blog.html",
+      "author": {
+        "@type": "Person",
+        "name": "Ombasa Isaac",
+        "url": "https://ombasaisaac.dev"
+      }
+    }
+  </script>
+
+</head>
+<body>
+
+  <!-- Skip link -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Scroll progress bar -->
+  <div id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════
+       HEADER — loaded dynamically
+  ═══════════════════════════════════════ -->
+  <div id="header-container"></div>
+
+  <!-- ═══════════════════════════════════════
+       MAIN CONTENT
+  ═══════════════════════════════════════ -->
+  <main id="main-content" tabindex="-1">
+
+    <!-- ═══════════════════════════════════════
+         SECTION 1 — PAGE HERO
+    ═══════════════════════════════════════ -->
+    <section class="bl-hero" id="bl-hero" aria-label="Blog introduction">
+      <div class="bl-hero__grid-bg" aria-hidden="true"></div>
+      <div class="bl-hero__orb bl-hero__orb--1" aria-hidden="true"></div>
+      <div class="bl-hero__orb bl-hero__orb--2" aria-hidden="true"></div>
+
+      <div class="bl-hero__inner">
+        <nav class="bl-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+          <span aria-current="page">Blog</span>
+        </nav>
+
+        <p class="bl-eyebrow">
+          <span class="status-dot" aria-hidden="true"><span class="status-ping"></span></span>
+          Words from the terminal
+        </p>
+
+        <h1 class="bl-hero__title">
+          Writing about<br><em>code</em>, craft<br>&amp; curiosity
+        </h1>
+
+        <p class="bl-hero__sub">
+          In-depth articles, tutorials, and opinions on web development, AI,
+          cybersecurity, and building software that actually matters.
+          No fluff — just practical knowledge from real experience.
+        </p>
+
+        <div class="bl-hero__actions">
+          <a href="#posts" class="bl-cta-primary">
+            <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+            Read Articles
+          </a>
+          <a href="#newsletter" class="bl-cta-ghost">
+            <i class="fa-solid fa-bell" aria-hidden="true"></i>
+            Subscribe
+          </a>
+        </div>
+
+        <!-- Blog stats -->
+        <div class="bl-hero__stats">
+          <div class="bl-hero__stat">
+            <span class="bl-hero__stat-n">12+</span>
+            <span class="bl-hero__stat-l">Articles</span>
+          </div>
+          <div class="bl-hero__stat-sep" aria-hidden="true"></div>
+          <div class="bl-hero__stat">
+            <span class="bl-hero__stat-n">5</span>
+            <span class="bl-hero__stat-l">Topics</span>
+          </div>
+          <div class="bl-hero__stat-sep" aria-hidden="true"></div>
+          <div class="bl-hero__stat">
+            <span class="bl-hero__stat-n">1k+</span>
+            <span class="bl-hero__stat-l">Readers</span>
+          </div>
+          <div class="bl-hero__stat-sep" aria-hidden="true"></div>
+          <div class="bl-hero__stat">
+            <span class="bl-hero__stat-n">Monthly</span>
+            <span class="bl-hero__stat-l">Cadence</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         SECTION 2 — FEATURED POST
+    ═══════════════════════════════════════ -->
+    <section class="bl-featured" id="featured" aria-labelledby="featured-heading">
+      <div class="bl-inner">
+        <div class="bl-section-top reveal">
+          <p class="bl-eyebrow"><i class="fa-solid fa-star" aria-hidden="true"></i>&nbsp;Featured Article</p>
+          <h2 class="bl-section-title" id="featured-heading">Editor's <em>pick</em></h2>
+        </div>
+
+        <article class="bl-featured-card reveal" aria-label="Featured article: Why Learn Python First">
+          <!-- Left: visual panel -->
+          <div class="bl-featured-card__img">
+            <div class="bl-featured-card__img-grid" aria-hidden="true"></div>
+            <i class="fa-brands fa-python bl-featured-card__icon" aria-hidden="true"></i>
+            <div class="bl-featured-card__img-glow" aria-hidden="true"></div>
+            <div class="bl-featured-card__badges">
+              <span class="bl-tag bl-tag--featured">Featured</span>
+              <span class="bl-tag bl-tag--cat">Python</span>
+            </div>
+          </div>
+
+          <!-- Right: content -->
+          <div class="bl-featured-card__body">
+            <div class="bl-featured-card__meta">
+              <time class="bl-meta-date" datetime="2024-11-15">Nov 15, 2024</time>
+              <span class="bl-meta-sep" aria-hidden="true">·</span>
+              <span class="bl-meta-read"><i class="fa-regular fa-clock" aria-hidden="true"></i> 5 min read</span>
+              <span class="bl-meta-sep" aria-hidden="true">·</span>
+              <span class="bl-meta-views"><i class="fa-regular fa-eye" aria-hidden="true"></i> 2.4k views</span>
+            </div>
+
+            <h3 class="bl-featured-card__title">
+              Why Learn Python First? A Beginner's Complete Perspective
+            </h3>
+
+            <p class="bl-featured-card__excerpt">
+              Python's clean syntax, massive ecosystem, and versatility across web development, AI,
+              and automation make it the smartest entry point for anyone starting in tech today.
+              After three years of using it daily, here's what I wish someone had told me
+              when I was starting out — and why I'd make the same choice again.
+            </p>
+
+            <div class="bl-featured-card__topics">
+              <span>Python basics</span>
+              <span>Learning path</span>
+              <span>Beginner tips</span>
+              <span>Career advice</span>
+            </div>
+
+            <div class="bl-featured-card__actions">
+              <a href="#" class="bl-cta-primary">
+                Read Article <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+              <div class="bl-featured-card__share">
+                <span class="bl-share-label">Share:</span>
+                <a href="#" class="bl-share-btn" aria-label="Share on Twitter"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+                <a href="#" class="bl-share-btn" aria-label="Share on LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+                <button class="bl-share-btn" id="copyPostLink" aria-label="Copy link" type="button"><i class="fa-solid fa-link" aria-hidden="true"></i></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         SECTION 3 — ALL POSTS (FILTERABLE GRID)
+    ═══════════════════════════════════════ -->
+    <section class="bl-posts" id="posts" aria-labelledby="posts-heading">
+      <div class="bl-inner">
+
+        <div class="bl-section-top bl-section-top--row reveal">
+          <div>
+            <p class="bl-eyebrow">All Writing</p>
+            <h2 class="bl-section-title" id="posts-heading">All <em>articles</em></h2>
+            <p class="bl-section-sub">Browse everything I've published — filter by topic or search by keyword.</p>
+          </div>
+
+          <!-- Search -->
+          <div class="bl-search-wrap">
+            <i class="fa-solid fa-magnifying-glass bl-search-icon" aria-hidden="true"></i>
+            <input
+              type="search"
+              id="blogSearch"
+              class="bl-search"
+              placeholder="Search articles…"
+              aria-label="Search blog articles"
+              autocomplete="off"
+            />
+            <button class="bl-search-clear" id="blogSearchClear" aria-label="Clear search" type="button" hidden>
+              <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Category filter -->
+        <div class="bl-filters reveal" role="tablist" aria-label="Filter articles by category">
+          <button class="bl-filter bl-filter--active" role="tab" aria-selected="true" data-filter="all" type="button">All</button>
+          <button class="bl-filter" role="tab" aria-selected="false" data-filter="python" type="button">Python</button>
+          <button class="bl-filter" role="tab" aria-selected="false" data-filter="webdev" type="button">Web Dev</button>
+          <button class="bl-filter" role="tab" aria-selected="false" data-filter="ai" type="button">AI / ML</button>
+          <button class="bl-filter" role="tab" aria-selected="false" data-filter="security" type="button">Security</button>
+          <button class="bl-filter" role="tab" aria-selected="false" data-filter="devtools" type="button">DevTools</button>
+          <button class="bl-filter" role="tab" aria-selected="false" data-filter="backend" type="button">Backend</button>
+        </div>
+
+        <!-- No results -->
+        <div class="bl-no-results" id="blogNoResults" hidden aria-live="polite">
+          <i class="fa-solid fa-file-circle-question" aria-hidden="true"></i>
+          <h3>No articles found</h3>
+          <p>Try a different category or search term.</p>
+          <button class="bl-cta-ghost" id="blogResetFilters" type="button">Clear Filters</button>
+        </div>
+
+        <!-- Posts grid -->
+        <div class="bl-grid" id="blogGrid">
+
+          <!-- POST 1 -->
+          <article class="bl-card reveal"
+            data-category="python"
+            data-title="why learn python first"
+            data-tags="python beginners learning career">
+            <div class="bl-card__img" style="background:linear-gradient(140deg,#061610 0%,#0a2018 100%)">
+              <i class="fa-brands fa-python" aria-hidden="true"></i>
+              <div class="bl-card__img-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="bl-card__body">
+              <div class="bl-card__meta">
+                <span class="bl-tag bl-tag--cat">Python</span>
+                <time class="bl-meta-date" datetime="2024-11-15">Nov 15, 2024</time>
+                <span class="bl-meta-read"><i class="fa-regular fa-clock" aria-hidden="true"></i> 5 min</span>
+              </div>
+              <h3 class="bl-card__title"><a href="#">Why Learn Python First? A Beginner's Perspective</a></h3>
+              <p class="bl-card__excerpt">Python's simplicity and versatility make it the smartest entry point for anyone starting out in tech. Here's why I chose it and what I learned.</p>
+              <div class="bl-card__footer">
+                <div class="bl-card__stats">
+                  <span><i class="fa-regular fa-eye" aria-hidden="true"></i> 2.4k</span>
+                  <span><i class="fa-regular fa-heart" aria-hidden="true"></i> 84</span>
+                </div>
+                <a href="#" class="bl-card__read-more">Read <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- POST 2 -->
+          <article class="bl-card reveal"
+            data-category="devtools"
+            data-title="mastering git basics"
+            data-tags="git github devtools workflow version control">
+            <div class="bl-card__img" style="background:linear-gradient(140deg,#14060a 0%,#1e0810 100%)">
+              <i class="fa-brands fa-git-alt" aria-hidden="true"></i>
+              <div class="bl-card__img-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="bl-card__body">
+              <div class="bl-card__meta">
+                <span class="bl-tag bl-tag--cat">DevTools</span>
+                <time class="bl-meta-date" datetime="2024-10-28">Oct 28, 2024</time>
+                <span class="bl-meta-read"><i class="fa-regular fa-clock" aria-hidden="true"></i> 4 min</span>
+              </div>
+              <h3 class="bl-card__title"><a href="#">Mastering Git Basics to Boost Your Developer Workflow</a></h3>
+              <p class="bl-card__excerpt">The essential Git commands every developer must know — branching strategies, rebasing, and keeping a clean, readable commit history.</p>
+              <div class="bl-card__footer">
+                <div class="bl-card__stats">
+                  <span><i class="fa-regular fa-eye" aria-hidden="true"></i> 1.8k</span>
+                  <span><i class="fa-regular fa-heart" aria-hidden="true"></i> 62</span>
+                </div>
+                <a href="#" class="bl-card__read-more">Read <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- POST 3 -->
+          <article class="bl-card reveal"
+            data-category="ai"
+            data-title="intro to machine learning"
+            data-tags="ai ml python tensorflow sklearn beginners">
+            <div class="bl-card__img" style="background:linear-gradient(140deg,#060a1a 0%,#0a1028 100%)">
+              <i class="fa-solid fa-brain" aria-hidden="true"></i>
+              <div class="bl-card__img-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="bl-card__body">
+              <div class="bl-card__meta">
+                <span class="bl-tag bl-tag--cat">AI / ML</span>
+                <time class="bl-meta-date" datetime="2024-09-10">Sep 10, 2024</time>
+                <span class="bl-meta-read"><i class="fa-regular fa-clock" aria-hidden="true"></i> 7 min</span>
+              </div>
+              <h3 class="bl-card__title"><a href="#">Intro to Machine Learning — A Beginner-Friendly Guide</a></h3>
+              <p class="bl-card__excerpt">Demystifying ML from supervised learning to neural networks — with practical Python examples you can run today without a GPU.</p>
+              <div class="bl-card__footer">
+                <div class="bl-card__stats">
+                  <span><i class="fa-regular fa-eye" aria-hidden="true"></i> 3.1k</span>
+                  <span><i class="fa-regular fa-heart" aria-hidden="true"></i> 110</span>
+                </div>
+                <a href="#" class="bl-card__read-more">Read <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- POST 4 -->
+          <article class="bl-card reveal"
+            data-category="backend"
+            data-title="building production ready rest api nodejs"
+            data-tags="nodejs express api rest backend jwt postgresql">
+            <div class="bl-card__img" style="background:linear-gradient(140deg,#060e0e 0%,#0a1414 100%)">
+              <i class="fa-solid fa-plug" aria-hidden="true"></i>
+              <div class="bl-card__img-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="bl-card__body">
+              <div class="bl-card__meta">
+                <span class="bl-tag bl-tag--cat">Backend</span>
+                <time class="bl-meta-date" datetime="2024-08-05">Aug 5, 2024</time>
+                <span class="bl-meta-read"><i class="fa-regular fa-clock" aria-hidden="true"></i> 6 min</span>
+              </div>
+              <h3 class="bl-card__title"><a href="#">Building a Production-Ready REST API with Node.js &amp; Express</a></h3>
+              <p class="bl-card__excerpt">From authentication and rate limiting to error handling and deployment — a complete walkthrough of building APIs that actually hold up in production.</p>
+              <div class="bl-card__footer">
+                <div class="bl-card__stats">
+                  <span><i class="fa-regular fa-eye" aria-hidden="true"></i> 2.7k</span>
+                  <span><i class="fa-regular fa-heart" aria-hidden="true"></i> 95</span>
+                </div>
+                <a href="#" class="bl-card__read-more">Read <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- POST 5 -->
+          <article class="bl-card reveal"
+            data-category="webdev"
+            data-title="css grid vs flexbox when to use what"
+            data-tags="css html frontend layout grid flexbox">
+            <div class="bl-card__img" style="background:linear-gradient(140deg,#060a16 0%,#080e20 100%)">
+              <i class="fa-brands fa-css3-alt" aria-hidden="true"></i>
+              <div class="bl-card__img-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="bl-card__body">
+              <div class="bl-card__meta">
+                <span class="bl-tag bl-tag--cat">Web Dev</span>
+                <time class="bl-meta-date" datetime="2024-07-20">Jul 20, 2024</time>
+                <span class="bl-meta-read"><i class="fa-regular fa-clock" aria-hidden="true"></i> 4 min</span>
+              </div>
+              <h3 class="bl-card__title"><a href="#">CSS Grid vs Flexbox — When to Use What (with Real Examples)</a></h3>
+              <p class="bl-card__excerpt">The definitive guide to choosing between CSS Grid and Flexbox — with code examples showing the right tool for each layout challenge you'll actually face.</p>
+              <div class="bl-card__footer">
+                <div class="bl-card__stats">
+                  <span><i class="fa-regular fa-eye" aria-hidden="true"></i> 4.2k</span>
+                  <span><i class="fa-regular fa-heart" aria-hidden="true"></i> 143</span>
+                </div>
+                <a href="#" class="bl-card__read-more">Read <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- POST 6 -->
+          <article class="bl-card reveal"
+            data-category="security"
+            data-title="web security essentials every developer should know"
+            data-tags="security owasp xss csrf sql injection headers">
+            <div class="bl-card__img" style="background:linear-gradient(140deg,#0e0a04 0%,#1a1008 100%)">
+              <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+              <div class="bl-card__img-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="bl-card__body">
+              <div class="bl-card__meta">
+                <span class="bl-tag bl-tag--cat">Security</span>
+                <time class="bl-meta-date" datetime="2024-06-12">Jun 12, 2024</time>
+                <span class="bl-meta-read"><i class="fa-regular fa-clock" aria-hidden="true"></i> 8 min</span>
+              </div>
+              <h3 class="bl-card__title"><a href="#">Web Security Essentials Every Developer Should Know in 2024</a></h3>
+              <p class="bl-card__excerpt">XSS, CSRF, SQL injection, and the OWASP Top 10 — the security vulnerabilities that will bite you in production and exactly how to defend against them.</p>
+              <div class="bl-card__footer">
+                <div class="bl-card__stats">
+                  <span><i class="fa-regular fa-eye" aria-hidden="true"></i> 3.5k</span>
+                  <span><i class="fa-regular fa-heart" aria-hidden="true"></i> 128</span>
+                </div>
+                <a href="#" class="bl-card__read-more">Read <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- POST 7 -->
+          <article class="bl-card reveal"
+            data-category="webdev"
+            data-title="react hooks you should know"
+            data-tags="react hooks javascript frontend useeffect usecallback usememo">
+            <div class="bl-card__img" style="background:linear-gradient(140deg,#060c1e 0%,#0a1430 100%)">
+              <i class="fa-brands fa-react" aria-hidden="true"></i>
+              <div class="bl-card__img-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="bl-card__body">
+              <div class="bl-card__meta">
+                <span class="bl-tag bl-tag--cat">Web Dev</span>
+                <time class="bl-meta-date" datetime="2024-05-08">May 8, 2024</time>
+                <span class="bl-meta-read"><i class="fa-regular fa-clock" aria-hidden="true"></i> 6 min</span>
+              </div>
+              <h3 class="bl-card__title"><a href="#">React Hooks Deep Dive — The Ones You Actually Need</a></h3>
+              <p class="bl-card__excerpt">Beyond useState and useEffect — a practical deep dive into useCallback, useMemo, useRef, and custom hooks with real performance implications.</p>
+              <div class="bl-card__footer">
+                <div class="bl-card__stats">
+                  <span><i class="fa-regular fa-eye" aria-hidden="true"></i> 2.1k</span>
+                  <span><i class="fa-regular fa-heart" aria-hidden="true"></i> 77</span>
+                </div>
+                <a href="#" class="bl-card__read-more">Read <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- POST 8 -->
+          <article class="bl-card reveal"
+            data-category="ai"
+            data-title="building ai chatbot with openai api python"
+            data-tags="ai openai python fastapi chatbot nlp api">
+            <div class="bl-card__img" style="background:linear-gradient(140deg,#061612 0%,#08201a 100%)">
+              <i class="fa-solid fa-robot" aria-hidden="true"></i>
+              <div class="bl-card__img-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="bl-card__body">
+              <div class="bl-card__meta">
+                <span class="bl-tag bl-tag--cat">AI / ML</span>
+                <time class="bl-meta-date" datetime="2024-04-02">Apr 2, 2024</time>
+                <span class="bl-meta-read"><i class="fa-regular fa-clock" aria-hidden="true"></i> 9 min</span>
+              </div>
+              <h3 class="bl-card__title"><a href="#">Building an AI Chatbot with the OpenAI API and Python</a></h3>
+              <p class="bl-card__excerpt">A complete step-by-step guide to building a production-grade conversational AI — from API setup and prompt engineering to multi-turn context and deployment.</p>
+              <div class="bl-card__footer">
+                <div class="bl-card__stats">
+                  <span><i class="fa-regular fa-eye" aria-hidden="true"></i> 4.8k</span>
+                  <span><i class="fa-regular fa-heart" aria-hidden="true"></i> 196</span>
+                </div>
+                <a href="#" class="bl-card__read-more">Read <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- POST 9 -->
+          <article class="bl-card reveal"
+            data-category="devtools"
+            data-title="docker for developers beginners guide"
+            data-tags="docker devops containers beginner workflow">
+            <div class="bl-card__img" style="background:linear-gradient(140deg,#060e14 0%,#081422 100%)">
+              <i class="fa-brands fa-docker" aria-hidden="true"></i>
+              <div class="bl-card__img-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="bl-card__body">
+              <div class="bl-card__meta">
+                <span class="bl-tag bl-tag--cat">DevTools</span>
+                <time class="bl-meta-date" datetime="2024-03-18">Mar 18, 2024</time>
+                <span class="bl-meta-read"><i class="fa-regular fa-clock" aria-hidden="true"></i> 5 min</span>
+              </div>
+              <h3 class="bl-card__title"><a href="#">Docker for Developers — A Beginner's Practical Guide</a></h3>
+              <p class="bl-card__excerpt">Stop saying "it works on my machine." Learn Docker from scratch — containers, images, Dockerfiles, Docker Compose, and your first containerised app.</p>
+              <div class="bl-card__footer">
+                <div class="bl-card__stats">
+                  <span><i class="fa-regular fa-eye" aria-hidden="true"></i> 2.9k</span>
+                  <span><i class="fa-regular fa-heart" aria-hidden="true"></i> 108</span>
+                </div>
+                <a href="#" class="bl-card__read-more">Read <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- POST 10 -->
+          <article class="bl-card reveal"
+            data-category="backend"
+            data-title="postgresql vs mongodb which to choose"
+            data-tags="postgresql mongodb sql nosql databases backend comparison">
+            <div class="bl-card__img" style="background:linear-gradient(140deg,#060e10 0%,#0a1418 100%)">
+              <i class="fa-solid fa-database" aria-hidden="true"></i>
+              <div class="bl-card__img-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="bl-card__body">
+              <div class="bl-card__meta">
+                <span class="bl-tag bl-tag--cat">Backend</span>
+                <time class="bl-meta-date" datetime="2024-02-14">Feb 14, 2024</time>
+                <span class="bl-meta-read"><i class="fa-regular fa-clock" aria-hidden="true"></i> 5 min</span>
+              </div>
+              <h3 class="bl-card__title"><a href="#">PostgreSQL vs MongoDB — Which Database Should You Choose?</a></h3>
+              <p class="bl-card__excerpt">The definitive comparison — when relational beats document-based, real performance benchmarks, and the decision framework I use for every new project.</p>
+              <div class="bl-card__footer">
+                <div class="bl-card__stats">
+                  <span><i class="fa-regular fa-eye" aria-hidden="true"></i> 3.3k</span>
+                  <span><i class="fa-regular fa-heart" aria-hidden="true"></i> 119</span>
+                </div>
+                <a href="#" class="bl-card__read-more">Read <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- POST 11 -->
+          <article class="bl-card reveal"
+            data-category="python"
+            data-title="python asyncio concurrency guide"
+            data-tags="python async asyncio concurrency performance backend">
+            <div class="bl-card__img" style="background:linear-gradient(140deg,#06100c 0%,#0a1a14 100%)">
+              <i class="fa-brands fa-python" aria-hidden="true"></i>
+              <div class="bl-card__img-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="bl-card__body">
+              <div class="bl-card__meta">
+                <span class="bl-tag bl-tag--cat">Python</span>
+                <time class="bl-meta-date" datetime="2024-01-22">Jan 22, 2024</time>
+                <span class="bl-meta-read"><i class="fa-regular fa-clock" aria-hidden="true"></i> 7 min</span>
+              </div>
+              <h3 class="bl-card__title"><a href="#">Python AsyncIO Concurrency — A Practical Guide for Backend Devs</a></h3>
+              <p class="bl-card__excerpt">Demystifying async Python — event loops, coroutines, tasks, and how to write truly concurrent code without the threading headaches.</p>
+              <div class="bl-card__footer">
+                <div class="bl-card__stats">
+                  <span><i class="fa-regular fa-eye" aria-hidden="true"></i> 1.9k</span>
+                  <span><i class="fa-regular fa-heart" aria-hidden="true"></i> 71</span>
+                </div>
+                <a href="#" class="bl-card__read-more">Read <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- POST 12 -->
+          <article class="bl-card reveal"
+            data-category="security"
+            data-title="jwt authentication best practices"
+            data-tags="jwt auth security nodejs api tokens refresh">
+            <div class="bl-card__img" style="background:linear-gradient(140deg,#100a04 0%,#1c1208 100%)">
+              <i class="fa-solid fa-key" aria-hidden="true"></i>
+              <div class="bl-card__img-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="bl-card__body">
+              <div class="bl-card__meta">
+                <span class="bl-tag bl-tag--cat">Security</span>
+                <time class="bl-meta-date" datetime="2023-12-05">Dec 5, 2023</time>
+                <span class="bl-meta-read"><i class="fa-regular fa-clock" aria-hidden="true"></i> 6 min</span>
+              </div>
+              <h3 class="bl-card__title"><a href="#">JWT Authentication Best Practices — What Nobody Tells You</a></h3>
+              <p class="bl-card__excerpt">The security mistakes developers make with JWTs — token storage, refresh token rotation, expiry strategies, and what to do when a token gets compromised.</p>
+              <div class="bl-card__footer">
+                <div class="bl-card__stats">
+                  <span><i class="fa-regular fa-eye" aria-hidden="true"></i> 2.8k</span>
+                  <span><i class="fa-regular fa-heart" aria-hidden="true"></i> 102</span>
+                </div>
+                <a href="#" class="bl-card__read-more">Read <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /.bl-grid -->
+
+        <!-- Load more -->
+        <div class="bl-load-more reveal">
+          <button class="bl-cta-ghost" id="loadMorePosts" type="button">
+            <i class="fa-solid fa-plus" aria-hidden="true"></i>
+            Load More Articles
+          </button>
+          <p class="bl-load-more__note">
+            Showing 12 of 12 articles ·
+            <a href="https://dev.to/ombasaisaac" target="_blank" rel="noopener noreferrer">
+              Read more on Dev.to <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </a>
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         SECTION 4 — NEWSLETTER
+    ═══════════════════════════════════════ -->
+    <section class="bl-newsletter" id="newsletter" aria-labelledby="newsletter-heading">
+      <div class="bl-inner">
+        <div class="bl-newsletter__inner reveal">
+          <div class="bl-newsletter__orb bl-newsletter__orb--1" aria-hidden="true"></div>
+          <div class="bl-newsletter__orb bl-newsletter__orb--2" aria-hidden="true"></div>
+
+          <div class="bl-newsletter__content">
+            <div class="bl-newsletter__left">
+              <p class="bl-eyebrow"><i class="fa-solid fa-bell" aria-hidden="true"></i>&nbsp;Stay Updated</p>
+              <h2 class="bl-newsletter__title" id="newsletter-heading">
+                Get new articles<br>in your <em>inbox</em>
+              </h2>
+              <p class="bl-newsletter__sub">
+                No spam. No fluff. One email per month with my latest articles,
+                tutorials, and occasional dev insights. Unsubscribe any time.
+              </p>
+              <div class="bl-newsletter__perks">
+                <div class="bl-newsletter__perk">
+                  <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                  <span>New articles the moment they drop</span>
+                </div>
+                <div class="bl-newsletter__perk">
+                  <i class="fa-solid fa-book" aria-hidden="true"></i>
+                  <span>Curated dev resources every month</span>
+                </div>
+                <div class="bl-newsletter__perk">
+                  <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                  <span>Zero spam — unsubscribe any time</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="bl-newsletter__right">
+              <form class="bl-newsletter__form" id="blogNewsletterForm" novalidate aria-label="Newsletter signup">
+                <div class="bl-newsletter__field">
+                  <label for="subscriberName" class="bl-newsletter__label">Your name</label>
+                  <input
+                    type="text"
+                    id="subscriberName"
+                    name="name"
+                    class="bl-newsletter__input"
+                    placeholder="Ombasa Isaac"
+                    autocomplete="given-name"
+                  />
+                </div>
+                <div class="bl-newsletter__field">
+                  <label for="subscriberEmail" class="bl-newsletter__label">
+                    Email address <span class="bl-newsletter__required" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="email"
+                    id="subscriberEmail"
+                    name="email"
+                    class="bl-newsletter__input"
+                    placeholder="hello@example.com"
+                    required
+                    autocomplete="email"
+                    aria-required="true"
+                    aria-describedby="newsletter-info"
+                  />
+                </div>
+                <div class="bl-newsletter__field">
+                  <label class="bl-newsletter__label">Topics you care about</label>
+                  <div class="bl-newsletter__checks">
+                    <label class="bl-check-label"><input type="checkbox" name="topics" value="webdev" checked /><span>Web Dev</span></label>
+                    <label class="bl-check-label"><input type="checkbox" name="topics" value="ai" /><span>AI / ML</span></label>
+                    <label class="bl-check-label"><input type="checkbox" name="topics" value="security" /><span>Security</span></label>
+                    <label class="bl-check-label"><input type="checkbox" name="topics" value="devtools" /><span>DevTools</span></label>
+                  </div>
+                </div>
+                <button type="submit" class="bl-newsletter__btn">
+                  <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                  Subscribe Free
+                </button>
+                <p class="bl-newsletter__info" id="newsletter-info">
+                  <i class="fa-solid fa-lock" aria-hidden="true"></i>
+                  Your email stays private. No selling, no sharing.
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         SECTION 5 — TAGS CLOUD
+    ═══════════════════════════════════════ -->
+    <section class="bl-tags" id="tags" aria-labelledby="tags-heading">
+      <div class="bl-inner bl-inner--center">
+        <div class="bl-section-top reveal">
+          <p class="bl-eyebrow">Browse by Topic</p>
+          <h2 class="bl-section-title" id="tags-heading">Popular <em>tags</em></h2>
+        </div>
+
+        <div class="bl-tags__cloud reveal">
+          <button class="bl-tag-chip" data-filter="python" type="button"><i class="fa-brands fa-python" aria-hidden="true"></i>Python<span>3</span></button>
+          <button class="bl-tag-chip" data-filter="webdev" type="button"><i class="fa-solid fa-globe" aria-hidden="true"></i>Web Dev<span>3</span></button>
+          <button class="bl-tag-chip" data-filter="ai" type="button"><i class="fa-solid fa-brain" aria-hidden="true"></i>AI / ML<span>2</span></button>
+          <button class="bl-tag-chip" data-filter="security" type="button"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i>Security<span>3</span></button>
+          <button class="bl-tag-chip" data-filter="devtools" type="button"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i>DevTools<span>2</span></button>
+          <button class="bl-tag-chip" data-filter="backend" type="button"><i class="fa-solid fa-server" aria-hidden="true"></i>Backend<span>2</span></button>
+          <button class="bl-tag-chip" data-filter="all" type="button"><i class="fa-solid fa-asterisk" aria-hidden="true"></i>All Articles<span>12</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         SECTION 6 — FINAL CTA
+    ═══════════════════════════════════════ -->
+    <section class="bl-cta" id="bl-hire" aria-labelledby="bl-hire-heading">
+      <div class="bl-cta__inner reveal">
+        <div class="bl-cta__orb bl-cta__orb--1" aria-hidden="true"></div>
+        <div class="bl-cta__orb bl-cta__orb--2" aria-hidden="true"></div>
+        <div class="bl-cta__content">
+          <p class="bl-eyebrow">Let's work together</p>
+          <h2 class="bl-cta__title" id="bl-hire-heading">
+            You've read the writing.<br>
+            Now let's build <em>something.</em>
+          </h2>
+          <p class="bl-cta__sub">
+            If my articles have been useful, imagine what we could build together.
+            I'm available for freelance projects and always open to a good conversation.
+          </p>
+          <div class="bl-cta__actions">
+            <a href="contact.html" class="bl-cta-primary">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              Get in Touch
+            </a>
+            <a href="projects.html" class="bl-cta-ghost">
+              See My Projects <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER — loaded dynamically
+  ═══════════════════════════════════════ -->
+  <div id="footer-container"></div>
+
+  <!-- Copy link toast - ensure hidden by default -->
+  <div class="bl-toast" id="copyToast" role="status" aria-live="polite" hidden>
+    <i class="fa-solid fa-check" aria-hidden="true"></i> Link copied!
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       SCRIPTS
+  ═══════════════════════════════════════ -->
+  <script src="js/components.js"></script>
+  <script src="js/headerfooter.js"></script>
+  <script src="js/blog.js"></script>
+
+</body>
+</html>
